@@ -1,0 +1,40 @@
+err exit 0
+xttest exit 0
+xttest2 exit 0
+xttest3 exit 0
+forttest exit 0
+gdtest exit 0
+wintertest exit 0
+frtest exit 0
+cytest exit 0
+journeytest exit 0
+denvertest exit 0
+den4test exit 0
+beattest exit 0
+wintest exit 0
+choicetest exit 124
+immtest exit 0
+daytest exit 0
+doortest exit 0
+haystest exit 0
+horsetest exit 0
+maptest exit 1
+tradetest exit 0
+camptest exit 0
+landtest exit 0
+test exit 0
+hstest exit 0
+rvtest exit 0
+seastest exit 0
+joetest exit 0
+loosetest exit 1
+maptest exit 1
+choicetest exit 0
+ALLDONE
+maptest rerun exit 1
+loosetest rerun exit 1
+DONE2
+maptest rerun2 exit 0
+loosetest rerun2 exit 1
+loosetest rerun3 exit 1
+loosetest rerun4 exit 0

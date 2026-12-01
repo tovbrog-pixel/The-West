@@ -1,0 +1,24 @@
+const { chromium } = require('playwright'); const path=require('path');
+(async()=>{ const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}); const pg=await b.newPage({viewport:{width:900,height:560}}); await pg.addInitScript(()=>{ try{ localStorage.setItem('bluestem_gfx','fast'); localStorage.setItem('bluestem_nobody','1'); localStorage.removeItem('bluestem_save_v1'); }catch(e){} });
+ const errs=[]; pg.on('pageerror',e=>errs.push('pageerror: '+e.message+' '+(e.stack||'').split('\n')[1])); pg.on('console',m=>{ if(m.type()==='error'||(m.type()==='warning'&&/no place/.test(m.text()))) errs.push(m.text()); });
+ await pg.route('https://cdn.jsdelivr.net/npm/three@0.160.0/**',r=>{ const u=r.request().url().replace('https://cdn.jsdelivr.net/npm/three@0.160.0/',''); r.fulfill({path:path.join(__dirname,'node_modules/three',u),contentType:'application/javascript'}); });
+ await pg.route('https://fonts.googleapis.com/**',r=>r.fulfill({body:'',contentType:'text/css'}));
+ await pg.goto('file://'+path.join(__dirname,'index.html')); await pg.waitForFunction(()=>window.__ready===true,null,{timeout:200000});
+ const out=await pg.evaluate(async()=>{ const T=window.__town, D=T.dbg, J=D.journey, JO=J.JOURNEY, DEN=J.DEN, FARO=J.FARO, X=D.horse, P=T.player, G=D.goods, L=[]; const log=(...a)=>L.push(a.join(' ')); const JZ=-14000;
+  const fr=async(k=3)=>{ for(let i=0;i<k;i++) await new Promise(r=>requestAnimationFrame(r)); }; const wait=ms=>new Promise(r=>setTimeout(r,ms));
+  const npc=id=>T.NPCS.find(n=>n.p.id===id); const day=()=>Math.floor(T.getMin()/1440);
+  const btns=n=>{ D.openTalk(n); const b=[...document.querySelectorAll('#tExtra button')].map(x=>x.textContent); D.closeTalk(); return b; };
+  const click=(n,re)=>{ D.openTalk(n); const bt=[...document.querySelectorAll('#tExtra button')].find(x=>re.test(x.textContent)); if(!bt){ D.closeTalk(); return 'NO BUTTON '+re; } bt.click(); const t=document.getElementById('tText')?.textContent||''; D.closeTalk(); return 'ok: '+t.slice(0,70); };
+  const at=async(id,h)=>{ T.setTime(h); await fr(1); const n=npc(id); T.setPlayer(n.g.position.x+0.8,n.g.position.z,0,n.y>1?n.y:undefined); await fr(1); return n; };
+  try{ T.setSpeed(0); X.addMoney(30000); T.setTime(15.5); J.startJourney('west'); const e=JO.stops[JO.stops.length-1]; D.hays.setGameMin(e.arr+40); T.NPCS.forEach(n=>n.snap()); await fr(4);
+  const INJ=D.range.INJ; INJ.hurt=false; DEN.rough=day(); T.setTime(22); T.setPlayer(196,JZ-200,0,0); const p0=X.purse(); await fr(3); log('beaten: hurt',INJ.hurt,'injury day recorded',INJ.day===day(),'black eye until day +',DEN.blackEye-day(),'lost',p0-X.purse());
+  D.hays.setGameMin((day()+1)*1440+9*60); D.worldNewDay&&D.worldNewDay(day()); T.NPCS.forEach(n=>n.snap()); await fr(2); log('next morning: still hurt',INJ.hurt);
+  const wx=await at('ddoctor',9); log('doctor at',wx.tPlace,wx.tSpot,'buttons',JSON.stringify(btns(wx)),'greets:',(()=>{ D.openTalk(wx); const t=document.getElementById('tText').textContent; D.closeTalk(); return t.slice(0,50); })());
+  const ck=await at('dclerkD1',10); log('shirt price with a black eye',btns(ck).filter(b=>/shirt/.test(b)).join(''));
+  const A=T.PLACES.dv_american; T.setTime(19.5); await fr(2); T.setPlayer(A.spots.inside.x,A.spots.inside.z,0,0.4); const u=D.USABLES.find(q=>/American House/.test(q.label)); const pa=X.purse(); u.fn(); await wait(900); log('American House with a black eye: charged',pa-X.purse(),'toast',document.getElementById('toast').textContent.slice(0,60));
+  const wx2=await at('ddoctor',10); const pb=X.purse(); log(click(wx2,/injuries/),'paid',pb-X.purse(),'hurt now',INJ.hurt,'eye button',btns(wx2).some(b=>/eye/.test(b)));
+  D.hays.setGameMin((day()+4)*1440+10*60); T.NPCS.forEach(n=>n.snap()); const ck2=await at('dclerkD1',10); log('four days on: shirt',btns(ck2).filter(b=>/shirt/.test(b)).join(''),'black eye',DEN.blackEye>=day());
+  const k=await at('dassay2',10); log('Kittle at',k.tPlace,k.tSpot);
+  }catch(e){ log('EXC',e.message,(e.stack||'').split('\n')[1]); }
+  return L; });
+ console.log(out.join('\n')); console.log('ERRORS',errs.length, errs.slice(0,10).join('\n')); await b.close(); })();

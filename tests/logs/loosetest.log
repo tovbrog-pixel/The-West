@@ -1,0 +1,65 @@
+ok    D-pad down focuses a group header: SUMMARY Bluestem and Fort Larkin  (52)
+ok    A opens the group: true
+ok    D-pad down again focuses a place button: BUTTON Bluestem Lumber Co.Pine shippe
+ok    D-pad right moves to another button: ×
+ok    B closes the panel: false
+map zoom step world
+ok    world sheet open
+ok    right stick up zooms in: s 6.82
+ok    left stick pans: cx 340 -> 396
+ok    press right stick resets: s 1
+ok    sticks on the sheet did not turn the player
+6 h out: ribbon visible false
+ok    no range 6 hours out
+ok    2 h out: one skyline group visible 1
+skyline scale y 0.72 opacity 1.00 hazeK 0.56 rot 0.00
+ok    skyline lower than Denver and solid
+ok    old ribbon hidden while the skyline shows
+half an hour out: scale 0.93 hazeK 0.37
+ok    skyline near full height on arrival
+ok    arrived in Denver
+ok    train skyline hidden in Denver
+ok    Denver skyline visible 1
+ok    eastbound 1 h out: skyline visible, turned about true 3.14
+ok    eastbound 4 h out: gone
+back at  on false
+hill materials 7
+ok    mesas, foothills, gulch ground and pines registered
+ok    ribbon materials incl. clones 7
+snowline Sep 8 298 Jan 15 126
+ok    snowline far lower in January
+ok    all clones share the snowline
+gulch ground emissive Jan 0.41
+ok    Central City hillsides white in January
+Jan 15 after jump: cover 0.71 target 0.67 storm false
+ok    January ground white without waiting for a storm
+ok    next ordinary day keeps it 0.70
+May 28 1871: cover 0.00
+ok    a jump to May clears the snow
+ok    gulch hills bare in late May 0.08
+1871: calloway=Rufus Youngblood | hollis=Henry Lott | rountree=Wade Harlan | cole=Amos Kinney | ramsey=Kid Rhodes | haskins='Dad' Zeke Burris | ab_burkett=Capt. Dudley Stroud
+ok    new bosses
+brand Lazy S boss Youngblood
+ok    new brand and outfit
+ok    boss speaks of his brand: Wade Harlan, trail boss for the Lazy S. We are taking twenty-five hundred head o
+ok    point rider names his boss: Henry Lott. I ride point for Mr. Youngblood. Born a slave on
+ok    no 1870 names left in anyone's lines 
+ok    camp place renamed: the Lazy S camp
+POI Drovers' camp: The Youngblood outfit's chuck wagon, bed | Lazy S camp: A Texas herd bound north for the Platte,
+ok    late May: the new men are in town
+HUD where Lazy S Camp
+ok    HUD names the new camp
+race banner A horse race on Main Street! A trooper of C Company against Amos Kinney of the Lazy S. The
+ok    race banner carries the new names
+cole look shirt 3a4a3a skin 4a2a1a
+ok    the Black drover's slot stays Black
+1872: calloway=Lon Harlan | hollis=Addison Dawson | rountree=Asa Rawls | cole=Isom Perry | ramsey=Kid Culp | haskins='Sourdough' Tobe Odom | ab_burkett=Capt. Ike McCulloch
+ok    1872 differs from 1871
+1870: calloway=Wes Calloway | hollis=Nathan Hollis | rountree=Clay Rountree | cole=Andy Cole | ramsey=Kid Ramsey | haskins=Pete Haskins | ab_burkett=Capt. Eli Burkett
+ok    1870 roster restored
+ok    1870 lines and names restored
+Feb 5: hollis hidden=true s0=hide ovr=false state=act | rountree hidden=true s0=hide ovr=false state=act | cole hidden=true s0=hide ovr=false state=act SEAST.on false
+ok    February: Hollis and Rountree gone south with their outfits
+ok    outfit survives save and load: Rufus Youngblood
+FAILS 0
+ERRS 0 

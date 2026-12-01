@@ -1,0 +1,39 @@
+ok    INJ.hurt=true is a grade-1 bruise
+ok    INJ.hurt=false heals a bruise
+ok    an old save shape loads as a bruise
+after gunshot: g 2 kind gunshot left 10 HUD Shot, laid up
+ok    grade 2, a week or two to mend
+ok    the HUD says so
+ok    walks at a crawl 0.70
+ok    no running
+horse own 
+Whitcomb offers: Have the hurt dressed and set, $5
+ok    $5 dressing offered for a grade-2 hurt
+purse 1250 -> 750 care true careTown bluestem left 10 -> 6
+ok    paid $5, under care, days cut
+ok    a day under care passes
+left after a day 4.5
+ok    care lapses in Denver
+mended after 4 days, g 0
+ok    the wound mends with luck and time
+after a bad night: g 3 HUD Gored, dying
+ok    untreated, it turns: grade 3
+ok    the HUD says dying
+ok    another town's doctor gives care through the old hook
+ok    under care, a middling roll does not kill (2.5%)
+dead true cause gored where denver day 9
+ok    dies of the wound in Denver
+ok    the Chronicle notice is up: THE BLUESTEM CHRONICLEDIED.At Denver, on Saturday, September 17, 1870, of a wound received at the stock pens, the stranger who came to Bluestem on the Kansas Pa
+ok    no walking about after death
+ok    the save is marked dead
+shot death_notice
+after 40 h starving: g 2 kind starving starve h 39.0
+ok    a day and a half without food lays you up
+ok    three days kill
+hart at hosp
+hart at hosp
+Hart offers: Put yourself in the doctor's hands, $10
+ok    the post surgeon takes a dying man for $10
+ok    cannot mount while laid up
+FAILS 0
+ERRS 0 

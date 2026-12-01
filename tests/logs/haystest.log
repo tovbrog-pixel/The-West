@@ -1,0 +1,27 @@
+boarded {"t":"11.10","ride":true,"town":"bluestem","dest":"Hays City","x":-132,"z":-6.5,"vis":true,"tz":24,"where":"Aboard, at Bluestem station","toast":"The conductor punches your ticket. Bluestem to Hays City. All aboard!"}
+after leaving bluestem {"t":"14.80","ride":true,"town":"hays","dest":"Hays City","x":-132,"z":2464.6,"vis":true,"tz":2498,"where":"Aboard the Kansas Pacific","toast":"The conductor punches your ticket. Bluestem to Hays City. All aboard!"}
+at hays {"t":"15.10","ride":true,"town":"hays","dest":"Hays City","x":-132,"z":2993.5,"vis":true,"tz":3024,"where":"Aboard, at Hays City station","toast":"The conductor punches your ticket. Bluestem to Hays City. All aboard!"}
+fps 7
+stepped down {"t":"15.11","ride":false,"town":"hays","dest":null,"x":-128.4,"z":2994,"vis":true,"tz":3024,"where":"Kansas Pacific Railway, Hays City","toast":"You step down onto the Hays City platform."}
+fps2 7
+hrourke at h_shamrock/bar hidden=false z=3021 btns=["Whiskey, 25¢","Beer, 10¢","Buy a bottle of whiskey, $2.20"] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hdev at h_shamrock/faro hidden=false z=3024 btns=["Buck the tiger, $1"] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hgibbs at h_hotel/serve hidden=false z=3024 btns=["A room for the night, $1.00"] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hlyle at h_shamrock/pat7 hidden=false z=3025 btns=[] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hsawyer at h_shamrock/pat3 hidden=false z=3021 btns=[] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+htrooper1 at h_shamrock/faro1 hidden=false z=3023 btns=[] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hbelle at h_varieties/stage hidden=false z=2966 btns=[] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hpettit at h_varieties/fiddle hidden=false z=2972 btns=[] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hannie at h_cafe/serve hidden=false z=2979 btns=["Dinner, 50¢","Any work for me?"] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hpruitt at h_cafe/tB8 hidden=false z=2978 btns=[] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hmoreau at h_barber/barber hidden=false z=2983 btns=["A shave, 15¢","A bath, 25¢"] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hfenn at h_hotel/dine12 hidden=false z=3023 btns=["Any work for me?"] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hhollis at h_rath/office hidden=false z=3030 btns=["Buy coffee, $0.59","Buy a plug of tobacco, $0.76","Buy five yards of calico, $0.95","Buy a sack of provisions, $4.10","Buy a buffalo robe, $3.70","Buy a lantern, $1.00","Buy half a dozen candles, $0.19","Buy a skinning knife and steel, $1.25","A new hickory shirt, $1.50","Any work for me?"] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hekdahl at h_cafe/tB9 hidden=false z=2977 btns=[] fact=A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols.
+hays platform {"t":"13.30","ride":false,"town":"hays","dest":null,"x":-129,"z":3000,"vis":true,"tz":2976,"where":"Kansas Pacific Railway, Hays City","toast":"You step down onto the Hays City platform."}
+boarded east {"t":"13.30","ride":true,"town":"hays","dest":"Bluestem","x":-132,"z":3006.5,"vis":true,"tz":2976,"where":"Kansas Pacific Railway, Hays City","toast":"The conductor punches your ticket. Hays City to Bluestem. All aboard!"}
+after leaving hays {"t":"17.30","ride":true,"town":"bluestem","dest":"Bluestem","x":-132,"z":535.4,"vis":true,"tz":502,"where":"Aboard the Kansas Pacific","toast":"The conductor punches your ticket. Hays City to Bluestem. All aboard!"}
+at bluestem {"t":"17.60","ride":true,"town":"bluestem","dest":"Bluestem","x":-132,"z":6.5,"vis":true,"tz":-24,"where":"Aboard, at Bluestem station","toast":"The conductor punches your ticket. Hays City to Bluestem. All aboard!"}
+home {"t":"17.60","ride":false,"town":"bluestem","dest":null,"x":-128.4,"z":6,"vis":true,"tz":-24,"where":"Kansas Pacific Railway","toast":"You step down onto the Bluestem platform."}
+facts trip:hays: | hays:hays:A trooper and a skinner shot at each other in front of the Shamrock last night. Both missed. Lyle took both their pistols. | hays:hays:Mooar's outfit came in off Big Creek with 413 hides. Hollis graded them and paid $2.55 for the prime ones. | price:bluestem: | arrive:bluestem: | arrive:bluestem:
+ERR 

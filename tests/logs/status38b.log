@@ -1,0 +1,19 @@
+introtest exit 1
+hstest exit 0
+err exit 0
+xttest exit 0
+xttest3 exit 0
+gdtest exit 0
+frtest exit 0
+journeytest exit 0
+den4test exit 0
+wintest exit 0
+daytest exit 0
+haystest exit 0
+maptest exit 0
+camptest exit 0
+rvtest exit 1
+joetest exit 1
+wytest exit 0
+mortaltest exit 0
+ALLDONE

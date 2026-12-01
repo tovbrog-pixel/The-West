@@ -1,0 +1,151 @@
+passes near:0ms sky:0ms night:17ms light:0ms faces:0ms clothes:0ms motion:0ms animals:0ms ground:159ms grass:189ms water:24ms trees:27ms weather:1ms nightstreets:6ms wind:1ms wildlife:54ms street:76ms roofs:20ms interiors:0ms train:0ms camps:2ms fort:17ms breaks:123ms hays:78ms varieties:3ms range:36ms cheyenne:11ms eastern:2ms river:2ms colorado:0ms wyoming:16ms kit2:0ms missouri:0ms wake:2ms wheelwater:0ms caving:0ms furnaces:0ms boilers:0ms boatwear:0ms steam:0ms nightwater:1ms riverfog:0ms riverbirds:7ms roustabouts:0ms landings:0ms otherboats:0ms mississippi:0ms stlfreight:0ms stldrays:0ms stlpaving:0ms eads:0ms stlsmoke:0ms stlgas:0ms stlcrowd:0ms kcgas:0ms kcboats:0ms kcbluff:0ms dvgas:0ms dvsmoke:0ms dvditch:0ms citystreets:0ms facades:0ms
+ok   pass near built
+ok   pass sky built
+ok   pass night built
+ok   pass light built
+ok   pass faces built
+ok   pass clothes built
+ok   pass motion built
+ok   pass animals built
+ok   pass ground built
+ok   pass grass built
+ok   pass water built
+ok   pass trees built
+ok   pass weather built
+ok   pass nightstreets built
+ok   pass wind built
+ok   pass wildlife built
+ok   pass street built
+ok   pass roofs built
+ok   pass interiors built
+ok   pass train built
+ok   pass camps built
+ok   pass fort built
+ok   pass breaks built
+ok   pass hays built
+ok   pass varieties built
+ok   pass range built
+ok   pass cheyenne built
+ok   pass eastern built
+ok   pass river built
+ok   pass colorado built
+ok   pass wyoming built
+ok   pass kit2 built
+ok   pass missouri built
+ok   pass wake built
+ok   pass wheelwater built
+ok   pass caving built
+ok   pass furnaces built
+ok   pass boilers built
+ok   pass boatwear built
+ok   pass steam built
+ok   pass nightwater built
+ok   pass riverfog built
+ok   pass riverbirds built
+ok   pass roustabouts built
+ok   pass landings built
+ok   pass otherboats built
+ok   pass mississippi built
+ok   pass stlfreight built
+ok   pass stldrays built
+ok   pass stlpaving built
+ok   pass eads built
+ok   pass stlsmoke built
+ok   pass stlgas built
+ok   pass stlcrowd built
+ok   pass kcgas built
+ok   pass kcboats built
+ok   pass kcbluff built
+ok   pass dvgas built
+ok   pass dvsmoke built
+ok   pass dvditch built
+ok   pass citystreets built
+ok   pass facades built
+ok   sky shader carries the sun and a cloud cover (0.36)
+ok   rain closes the sky over (1.00)
+ok   moon waxing gibbous on September 8, 1870 (age 13.4 days, 98% lit)
+ok   at 10:30 p.m. the moon stands high in the south (alt 39 deg)
+ok   at 11 a.m. the moon is below the horizon
+ok   at sunset it is rising in the east
+ok   sun shafts pass in the composer
+ok   faces 531 and clothing 531 built on the people
+ok   people near the pump get blinks and weight shifts (22)
+ok   animals animated with extras, January cold 0.96 (breath shows above 0.45)
+ok   ground patched on 16 materials, 140 wallows, buffalo trails
+June pasque flower:0 wild indigo:0 spiderwort:900 pale coneflower:1800 butterfly milkweed:1800 black-eyed Susan:1800 purple prairie clover:0 blazing star:0 goldenrod:0 aster:0
+Dec pasque flower:0 wild indigo:0 spiderwort:0 pale coneflower:0 butterfly milkweed:0 black-eyed Susan:0 purple prairie clover:0 blazing star:0 goldenrod:0 aster:0
+ok   June: coneflower and milkweed in bloom
+ok   December: no flowers
+ok   grass taller with seed stalks in September (1.85, seed 1.00) than in December (1.06)
+ok   water patched on 4 materials, 1283 cattail clumps
+ok   creek ripples stop under the January ice
+ok   cottonwoods (35) in leaf in July, bare in January
+ok   October leaves turn yellow (#d8b830 against #728a40)
+ok   rain wets the town (0.020)
+ok   January snow lies on roofs (0.85)
+ok   lamplight pools for 44 buildings
+ok   fireflies over the creek on a June night (k 1.00, wind 0.49)
+ok   the flag turns on its pole; dust and dust-devil pools built
+ok   jackrabbits 9, prairie dogs 48, pronghorn on the Denver plain 14
+ok   Main Street relief mesh with ruts (65631 vertices)
+ok   stovepipes 27 and 5 washing lines
+ok   laundry out on Monday morning, in on Thursday
+ok   tobacco haze in the Bull's Head at night (0.99)
+ok   the engine at the depot smokes (43 puffs alive)
+ok   camp fires 3 and the chuck wagon fly
+ok   two sentries walking their posts
+ok   yucca 420 and cedars 70 in the breaks
+ok   yucca in bloom in June, not in September
+ok   January 1873: hide ricks along the track (3), no bones
+ok   June 1876: three bone ricks, no hides
+ok   September 1870: neither
+ok   the act curtain is up at 8:36 (0.04) and down at 7:30 (1.00)
+ok   skeletons on the range: 0 in 1870, 120 in 1874
+ok   range wagon road ribbon faces up and rides the drawn ground; old slabs sunk: {"up":1,"sunk":7776,"minLift":-0.10214914798736574,"vis":true}
+ok   lodge covers, flaps and six camp dogs
+ok   herd dust over Abilene in July 1871 (0.34)
+ok   the St. Louis levee relaid in granite setts
+ok   Fort Laramie grove taken out (2 meshes), 160 willows on the banks
+ok   pass 31: the Missouri water patched
+ok   pass 35: two firemen and the furnace glow
+ok   pass 35: the fire doors keep a deep orange at night
+ok   pass 36: boiler detail built
+ok   pass 37: boat paint weathered
+ok   pass 42: roustabouts at the Lexington landing (7)
+ok   pass 43: river-town smoke sources (16)
+ok   pass 39: light paths on the water at night (4)
+ok   pass 32: foam trail astern (309 patches)
+ok   pass 33: water pouring off the wheels (29)
+ok   pass 38: exhaust coughs from the scape pipes (132)
+     caving event fired: true (depends on a cut bank ahead)
+ok   pass 40: morning fog on the river when the day calls for it (k 0.80)
+ok   pass 41: white pelicans over the river in September (16)
+ok   pass 46: freight on the levee (364 pieces)
+ok   pass 47: drays on the levee (7)
+ok   pass 48: setts relaid
+ok   pass 49: the Eads Bridge built for the date
+ok   pass 50: city smoke sources and mill stacks (70, 7)
+ok   pass 51: gas lamps lit at night (26, k 0.84)
+ok   pass 52: people on the levee (16)
+ok   pass 44: banked-fire smoke at the moored boats (16)
+ok   St. Louis freight, people and drays block the way (37 freight, 16 people, 5 walkers, 7 drays; set on true)
+ok   a dray halts for a man standing in its lane (moved 0.000 m)
+ok   pass 49: the bridge grows with the years, the stone approach by 1872, both decks by 1875 (648 / 2636 / 8308 / 12524 vertices)
+ok   pass 53: gas lamps on Main Street (18)
+ok   pass 54: two packets at the levee, stand-ins sunk (198 vertices)
+ok   pass 55: bluff materials patched (3)
+ok   pass 56: Denver gas lamps absent in 1870, lit from January 22, 1871
+ok   pass 57: Denver smoke sources (50)
+ok   pass 58: the City Ditch runs in July and stands dry in February
+ok   pass 59: town streets patched
+ok   pass 60: peeling retuned on 8 paints, brick weathered
+ok   no pass tick has thrown
+touring 211 places
+   40 places, errors 0
+   80 places, errors 0
+   120 places, errors 0
+   160 places, errors 0
+   200 places, errors 0
+ok   every one of 211 places visited without a page error
+ok   no pass tick threw anywhere on the tour
+ALL OK errors: 0

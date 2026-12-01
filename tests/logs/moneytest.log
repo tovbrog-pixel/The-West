@@ -1,0 +1,61 @@
+ok    October 1871: Hale sells through steers to winter
+beef 1975 buy price 1075
+ok    the glut price is near half the beef price
+Hale offers: Buy 25 head of through Texas steers to winter, $268.75 | Buy 50 head of through Texas steers to winter, $537.50 | Buy 100 head of through Texas steers to winter, $1075.00
+ok    bought 50 head
+ok    50 head on the creek, purse debited 53750
+ok    hired the herder
+Beck offers: Buy five tons of prairie hay stacked on the creek, $15
+ok    five tons of hay stacked
+ok    ten cows stand for 50 head on the creek bottom
+expected toll this winter without help 0.50
+hard winter 1871-72: alive 30 dead 20 strayed 0 herder still on true
+ok    the hard winter, with a herder and hay, killed between a sixth and two thirds
+ok    April: wintered cattle bring a premium (2800 against 2325)
+ok    sold to Hale
+ok    paid for the survivors, the creek empty
+ok    no cows on the creek after the sale
+1872 fall price 1850 of beef 2325
+ok    1872: no glut, the fall price is four fifths
+ok    100 head bought
+open winter 1872-73, no herder, no hay: alive 86 dead 4 strayed 10
+ok    an open winter spares most of them
+ok    the open winter cost fewer per head than the hard one
+ok    no account: Thornbury explains and lends nothing
+with a horse: Ask about a loan | Borrow fifty dollars on your note, ninety days, on your horse Smoky | Borrow one hundred dollars on your note, ninety days, on your horse Smoky
+ok    a horse secures one hundred and no more
+ok    ninety-six dollars in hand, a hundred due
+ok    one day past due: the horse is still yours
+ok    eleven days past due: the bank took the horse
+ok    the Chronicle reports the sale
+ok    a town lot secures two hundred
+ok    two hundred borrowed
+ok    renewed once
+ok    ninety more days
+ok    no second renewal
+ok    paid off
+ok    the lot is still yours
+Pratt at landoff
+Pratt offers: Let the eighty to a tenant on thirds
+ok    the eighty let on thirds
+ok    July 15, 1873: a third of forty acres at ten bushels and sixty cents, $80: 8000
+ok    1874: the grasshoppers took the tenant's wheat, no third
+ok    1876: fourteen bushels of Turkey Red, $112
+Whitcomb at doctor INJ g 2 hurt true care false purse 100
+doctor offers: Have the hurt dressed and set, $5 | Ask the doctor to trust you for the fee (five dollars on account)
+ok    with a dollar in the purse the doctor offers credit (the talk panel hides the $5 button on its own)
+ok    treated on credit, five dollars owed
+ok    paid the doctor
+ok    account settled
+ok    the notebook ledger shows worth and prospects
+net worth now 27900
+ok    April 1, 1872: Mrs. Gore keeps the Cottage
+ok    May 1, 1872: the Gores gone to Ellsworth, Mrs. Caldwell at the desk
+ok    1876 shut: the Lindberg cow lives
+ok    1876 open: the fever took the Lindberg cow
+ok    January 1875: relief flour on the depot platform
+ok    June 1875: the platform clear
+ok    the road agents event is registered on the Chugwater leg
+Nov 5, 1871 reads as 11 / 15
+ok    the money record survives a save and a load
+ALL OK errors: 0

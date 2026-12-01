@@ -1,0 +1,5 @@
+places ["Go to Hays CityThe hide town, 60 miles west on the Kansas Pacific","Bluestem Lumber Co.Pine shipped in by rail from Leavenworth for a town with no timber of its own.","Bluestem CemeteryThe burying ground north of the east end. A fresh grave waits for a Goliad drover.","Bluestem Creek footbridgeCottonwoods, a plank footbridge and the best catfish hole in town."]
+after places click z= 3001 Main Street
+town row Bluestem,Hays City*
+after menu click z= 1
+ERR 

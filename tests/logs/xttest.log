@@ -1,0 +1,34 @@
+KC kc The Kansas Pacific yards, West Bottoms @-106,-48080
+kc npcs visible 5
+ambrose kcstreet b3 Go along with him to his brother's office|Tell him you have no people in Cincinnati
+ok: Splendid! It's only a step. This way, this way.
+lost 2812
+keogh Tell him about the friendly gentleman at the depot
+ok: Ambrose. Charlie Ambrose, from Cincinnati and a dozen other places. We
+moeller pa0 Work a day on the killing floor, $1.75
+ryley Buy coffee, $0.30|Buy a plug of tobacco, $0.41|Buy five yards of calico, $0.48|Buy a sack of provisions, $2.70|Buy a lantern, $0.65|Buy half a dozen candles, $0.11|Buy a case of notions, $7.60
+ok: Pleasure doing business.
+sprague Sell a buffalo robe, $8.85
+ok: Morning. I don't believe we've met. The name's Mr..
+kcagent Ticket to Abilene, $9.80|Ticket to Bluestem, $13.20|Ticket to Hays City, $16.80|Ticket to Denver, $40.80 (you have $31.73)
+ok: Westbound at nine tonight. Abilene at half past eight in the morning.
+kc board Board the westbound for Abilene
+chose Pay the porter $2 for a berth
+after kc->ab abilene The Kansas Pacific track, Abilene @48,-43990 day 1 h 8.50
+GN golden Washington Avenue, Golden @4,-52161 day 1
+farnum d0 Write a letter to Mr. Pettengill at Kansas City, 8¢|Wire Mr. Pettengill at Kansas City, $1|Write a letter to Mr. Blakesley at Kansas City, 8¢|Wire Mr. Blakesley at Kansas City, $1|Write a letter to Mr. Sprague at Kansas City, 8¢|Wire Mr. Sprague at Kansas City, $1|Write a letter to Mr. Ryley at Kansas City, 8¢|Wire Mr. Ryley at Kansas City, $1|Ask about trains to Denver
+evans coal0 Dig coal for a shift, $2.25|Ask to go into the coal bank and look
+ok: Go on. Mind the cars, and mind your light.
+coal usable Walk into the coal bank
+under true The Golden coal bank, in the dark @-60,-50698
+after dark walk The Golden coal bank, in the dark @-60,-50711 hurt false
+loveland Buy a lantern, $1.15|Buy half a dozen candles, $0.11|Buy coffee, $0.50|Buy a plug of tobacco, $0.63|Sell a case of notions, $12.95|Buy a share of Colorado Central stock, $10
+celebrating 17
+fenwick Ticket to Hays City, $24.00 (you have $19.93)|Ticket to Bluestem, $27.60 (you have $19.93)|Ticket to Cheyenne, $10.60|Dinner at the depot lunch counter, 50¢|Write a letter to Mr. Loveland at Golden, 8¢|Wire Mr. Loveland at Golden, $1|Write a letter to Rhys Evans at Golden, 8¢|Wire Rhys Evans at Golden, $1|Write a letter to Mr. Farnum at Golden, 8¢|Wire Mr. Farnum at Golden, $1|Write a letter to Mr. Pettengill at Kansas City, 8¢|Wire Mr. Pettengill at Kansas City, $1|Ticket to Golden on the Colorado Central, $1.00
+ok: Into the bag. It goes out on the next train. An answer, if you get one
+cc usable false
+bobtail usable Ride the cage down into the Bobtail
+under g_bobtail The Bobtail, three-hundred level, in the dark @-200,-37601
+light Light a candle
+walked lit The Bobtail, three-hundred level @-200,-37611 hurt false
+ERRS 

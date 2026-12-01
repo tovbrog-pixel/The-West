@@ -1,0 +1,54 @@
+pratt at landoff
+pratt buttons ["Buy the lot between Duval's and Holloway's, $90.00","Buy the lot beside the doctor's, $75.00","Buy the lot east of the lumber yard, $80.00","Buy the railroad eighty across the creek, $240.00","Buy the railroad eighty on time, $60.00 down","Ask about homestead land","Go to Junction City and file in person, $14 and $10 in fares","Swear your affidavit before Pratt and mail it, $14 and $3 for his trouble"]
+pratt buttons with $10 ["Ask about homestead land"]
+buy B1: ok: Here is your deed, recorded and sealed. Build what you like on it, so  paid 9000 {"st":"own","house":null,"debt":0,"nights":0,"lodger":false}
+buy B2: ok: Here is your deed, recorded and sealed. Build what you like on it, so  paid 7500
+buy B3: ok: Here is your deed, recorded and sealed. Build what you like on it, so  paid 8000
+treadway at lumber buttons ["Buy shanty lumber for your north side lot, $45","Order a frame house for your north side lot, $350, Moss to build it","Buy shanty lumber for your lot by the doctor's, $45","Order a frame house for your lot by the doctor's, $350, Moss to build it","Buy shanty lumber for your lot by the lumber yard, $45","Order a frame house for your lot by the lumber yard, $350, Moss to build it","Any work for me?"]
+shanty lumber B1: ok: I'll have the boys haul it out this afternoon. Two good days of your o paid 4500 {"st":"own","house":{"kind":"shanty","stage":0,"started":0},"debt":0,"nights":0,"lodger":false}
+frame B2: ok: Moss will start in the morning. Four days, if the weather holds. You w paid 35000 {"st":"own","house":{"kind":"frame","stage":0,"started":0},"debt":0,"nights":0,"lodger":false}
+work at 19:00 offered 0 -> NO USABLE /Work on your shanty/ stage 0
+work at 8:00: used stage 1 hours 4
+work again: used stage 2 done true work still offered 0
+walk east into west wall: x -2.10 (wall at -1.8)
+walk in the door: inside B1 z 0.20 floor y 0.14
+use near bed label Sleep in your own bed until morning
+put: used inv coffee 0 chest {"coffee":3,"whiskey":2}
+take: used inv coffee 3 whiskey 2
+sleep: used day+ 1 hour 6.50
+frame day 1 stage 1 done false
+frame day 2 stage 2 done false
+frame day 3 stage 3 done false
+frame day 4 stage 4 done true
+walk into frame house: inside B2
+lodger offered 1 -> used bed offered 0
+rent a day 45
+turn out: used lodger false bed offered 1
+horse at own stable fedDay 5 = day-1 5
+horse in street fedDay -5
+eighty on time: ok: Sixty down and one hundred eighty within thirty days. Miss the day and paid 6000 {"st":"own","house":null,"debt":18000,"nights":0,"lodger":false} due in 30
+pay balance: ok: Paid in full. I will send the deed to Topeka for recording. paid 18000 debt 0
+unpaid after due: {"st":"forfeit","house":{"kind":"shanty","stage":2,"started":0},"debt":0,"nights":0,"lodger":false}
+file claim: ok: Still here, I see. What is it?
+paid 2400 {"st":"claim","house":null,"debt":0,"nights":0,"lodger":false}
+lay out without tools 0 sod lumber at treadway ["Buy shanty lumber for your claim, $45"]
+greenbaum at church tools btn []
+buy tools: NO BUTTON /plow/ paid 0 tools false
+(Greenbaum not at his counter today; tools given)
+lay out: used {"st":"claim","house":{"kind":"sod","stage":0,"started":3},"debt":0,"nights":0,"lodger":false}
+cut sod: used stage 1
+cut sod: used stage 2
+cut sod: used stage 3
+sod house done true
+walk into sod house: inside H1 y 0.87 ground 0.73
+commute before six months []
+nights 5
+commute: ok: Morning. Well now, I wondered if you had moved on. Good to see you.
+paid 21000 {"st":"own","house":{"kind":"sod","stage":3,"started":3},"debt":0,"nights":60,"lodger":false}
+never settled after six months: {"st":"lapsed","house":null,"debt":0,"nights":60,"lodger":false}
+sell buttons ["Sell lot on the north side and board shanty back to the railroad, $108.00","Sell lot by the doctor's and frame house back to the railroad, $340.00","Sell lot by the lumber yard back to the railroad, $64.00","Sell homestead claim and sod house back to the railroad, $144.00"]
+sell B3: ok: Done. A family from Ohio has been asking about land just like it. got 6400 {"st":"sold","house":null,"debt":0,"nights":0,"lodger":false}
+journal mentions house true
+after load same true B1 cols 8
+map ok
+ERRORS 0

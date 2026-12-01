@@ -1,0 +1,4 @@
+histtest exit 1
+loosetest exit 0
+xttest exit 0
+ALLDONE

@@ -1,0 +1,18 @@
+gfxtest exit 1
+moneytest exit 0
+histtest exit 0
+landtest exit 0
+xttest2 exit 0
+forttest exit 0
+wintertest exit 0
+cytest exit 0
+denvertest exit 0
+beattest exit 0
+immtest exit 0
+doortest exit 0
+horsetest exit 0
+tradetest exit 0
+test exit 0
+seastest exit 0
+loosetest exit 1
+ALLDONE

@@ -1,0 +1,33 @@
+voss Hire a horse for the ride to Denver, $8.00|Hire a horse for the ride to Fort Laramie, $7.00
+ok: She knows the road. Turn her in at the post trader's corral at Fort La
+chose An easy pace, four or five miles an hour
+mile 12.2 h 10.7 The Fort Laramie road, past Cheyenne · 76 miles to Fort Laramie
+panel: Rattlesnake chose Grab leather and ride it out
+mile 18.0 h 12.7 The Fort Laramie road, at Lodgepole Creek · 70 miles to Fort Laramie
+mile 26.0 h 14.5 The Fort Laramie road, at Horse Creek · 62 miles to Fort Laramie
+mile 46.5 h 19.0 The Fort Laramie road, past Horse Creek · 42 miles to Fort Laramie
+panel: Nightfall on the Fort Laramie road chose Put up at Phillips' ranch on the Chugwat
+panel: The day's ride chose An easy pace, four or five miles an hour
+mile 66.0 h 10.0 The Fort Laramie road, at Chug Springs · 22 miles to Fort Laramie
+mile 88.0 h 14.9 Fort Laramie
+arrived fort Fort Laramie @-40,-29918 day 1
+places The parade groundOld B / Post Trader's StoreFor / Quartermaster's Office
+fort folk fl_sgt:flout/false fl_clerk:fl_trader/false fl_lt:flout/false fl_mrs:flout/false
+clerk fl_trader clerkL
+bunk true
+woke 6.00 day 2
+clerk btns Hire a horse for the ride to Cheyenne, $7.00
+ok: She knows the road. Turn her in at the livery in Cheyenne; we settle u
+chose An easy pace, four or five miles an hour
+mile 22.0 h 13.9 The Fort Laramie road, at Chug Springs · 66 miles to Cheyenne
+mile 38.4 h 17.5 The Fort Laramie road, past Chug Springs · 50 miles to Cheyenne
+panel: Company on the road chose Ride along with him
+mile 40.0 h 17.9 The Fort Laramie road, at the Chugwater bluffs · 48 miles to Cheyenne
+mile 45.0 h 19.0 The Fort Laramie road, past the Chugwater bluffs · 43 miles to Cheyenne
+panel: Nightfall on the Fort Laramie road chose Camp beside the road
+panel: The day's ride chose An easy pace, four or five miles an hour
+mile 62.0 h 9.8 The Fort Laramie road, at Horse Creek · 26 miles to Cheyenne
+mile 70.0 h 11.6 The Fort Laramie road, at Lodgepole Creek · 18 miles to Cheyenne
+mile 88.0 h 15.6 Fifteenth Street, Cheyenne
+back cheyenne Fifteenth Street, Cheyenne @44,-20121
+ERRS 

@@ -1,0 +1,79 @@
+passes near:0ms sky:0ms night:9ms light:0ms faces:0ms clothes:0ms motion:0ms animals:0ms ground:97ms grass:215ms water:35ms trees:28ms weather:1ms nightstreets:15ms wind:1ms wildlife:43ms street:69ms roofs:20ms interiors:0ms train:0ms camps:2ms fort:23ms breaks:106ms hays:75ms varieties:3ms range:18ms cheyenne:7ms eastern:1ms river:2ms colorado:0ms wyoming:20ms
+ok   pass near built
+ok   pass sky built
+ok   pass night built
+ok   pass light built
+ok   pass faces built
+ok   pass clothes built
+ok   pass motion built
+ok   pass animals built
+ok   pass ground built
+ok   pass grass built
+ok   pass water built
+ok   pass trees built
+ok   pass weather built
+ok   pass nightstreets built
+ok   pass wind built
+ok   pass wildlife built
+ok   pass street built
+ok   pass roofs built
+ok   pass interiors built
+ok   pass train built
+ok   pass camps built
+ok   pass fort built
+ok   pass breaks built
+ok   pass hays built
+ok   pass varieties built
+ok   pass range built
+ok   pass cheyenne built
+ok   pass eastern built
+ok   pass river built
+ok   pass colorado built
+ok   pass wyoming built
+ok   sky shader carries the sun and a cloud cover (0.36)
+ok   rain closes the sky over (1.00)
+ok   moon waxing gibbous on September 8, 1870 (age 13.4 days, 98% lit)
+ok   at 10:30 p.m. the moon stands high in the south (alt 39 deg)
+ok   at 11 a.m. the moon is below the horizon
+ok   at sunset it is rising in the east
+ok   sun shafts pass in the composer
+ok   faces 531 and clothing 531 built on the people
+ok   people near the pump get blinks and weight shifts (22)
+ok   animals animated with extras, January cold 0.96 (breath shows above 0.45)
+ok   ground patched on 16 materials, 140 wallows, buffalo trails
+June pasque flower:0 wild indigo:0 spiderwort:900 pale coneflower:1800 butterfly milkweed:1800 black-eyed Susan:1800 purple prairie clover:0 blazing star:0 goldenrod:0 aster:0
+Dec pasque flower:0 wild indigo:0 spiderwort:0 pale coneflower:0 butterfly milkweed:0 black-eyed Susan:0 purple prairie clover:0 blazing star:0 goldenrod:0 aster:0
+ok   June: coneflower and milkweed in bloom
+ok   December: no flowers
+ok   grass taller with seed stalks in September (1.85, seed 1.00) than in December (1.06)
+ok   water patched on 4 materials, 1283 cattail clumps
+ok   creek ripples stop under the January ice
+ok   cottonwoods (35) in leaf in July, bare in January
+ok   October leaves turn yellow (#d8b830 against #728a40)
+ok   rain wets the town (0.020)
+ok   January snow lies on roofs (0.85)
+ok   lamplight pools for 44 buildings
+ok   fireflies over the creek on a June night (k 1.00, wind 0.49)
+ok   the flag turns on its pole; dust and dust-devil pools built
+ok   jackrabbits 9, prairie dogs 48, pronghorn on the Denver plain 14
+ok   Main Street relief mesh with ruts (65631 vertices)
+ok   stovepipes 27 and 5 washing lines
+ok   laundry out on Monday morning, in on Thursday
+ok   tobacco haze in the Bull's Head at night (0.99)
+ok   the engine at the depot smokes (43 puffs alive)
+ok   camp fires 3 and the chuck wagon fly
+ok   two sentries walking their posts
+ok   yucca 420 and cedars 70 in the breaks
+ok   yucca in bloom in June, not in September
+ok   January 1873: hide ricks along the track (3), no bones
+ok   June 1876: three bone ricks, no hides
+ok   September 1870: neither
+ok   the act curtain is up at 8:36 (0.04) and down at 7:30 (1.00)
+FAIL skeletons on the range: 0 in 1870, 0 in 1874
+ok   lodge covers, flaps and six camp dogs
+ok   herd dust over Abilene in July 1871 (0.06)
+ok   the St. Louis levee relaid in granite setts
+ok   Fort Laramie grove taken out (2 meshes), 160 willows on the banks
+ok   no pass tick has thrown
+FAILED 1 errors: 0
+exit 1

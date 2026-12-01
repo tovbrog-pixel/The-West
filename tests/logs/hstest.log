@@ -1,0 +1,53 @@
+pratt landoff ["Buy the lot between Duval's and Holloway's, $90.00","Buy the lot beside the doctor's, $75.00","Buy the lot east of the lumber yard, $80.00","Buy the railroad eighty across the creek, $240.00","Buy the railroad eighty on time, $60.00 down","Ask about homestead land","Go to Junction City and file in person, $14 and $10 in fares","Swear your affidavit before Pratt and mail it, $14 and $3 for his trouble"]
+ok: The quarter in the breaks southwest of town is government land, open t
+ok: Back again? What else can I do for you?
+filed: st claim days later 2 paid 2400 filed 1 hour 11.5 at -113 -2
+pratt now ["Buy the lot between Duval's and Holloway's, $90.00","Buy the lot beside the doctor's, $75.00","Buy the lot east of the lumber yard, $80.00","Buy the railroad eighty across the creek, $240.00","Buy the railroad eighty on time, $60.00 down","Ask how your claim stands","Hire a man with oxen to break ten acres, $25"]
+ok: Not settled yet: you must live on it within 179 more days. No dwelling
+greenbaum merc true NO BUTTON /breaking plow/ tools false
+(tools given)
+claim usables Lay out a sod house here | Dig a dugout into the slope (a long day) | Break prairie with the plow, behind a borrowed yoke of oxen ($1.50, a day) | Dig on the well (a day)
+used Dig a dugout into the slope (a long day)
+house {"kind":"dugout","stage":1,"started":2} done true hour 17.0
+cols in house 9
+bed usable true
+used Sleep in your own bed until morning
+nights 1 settled 2 toast Your first night on your own land. The land office counts your residence from to
+used Plow a fireguard around the buildings (half a day)
+guard true
+used Dig on the well (a day)
+used Dig on the well (a day)
+used Dig on the well (a day)
+well 3
+used Break prairie with the plow, behind a borrowed yoke of oxen ($1.50, a day)
+broken 1.5
+month 8 sow usable true
+used Sow winter wheat on your broken ground ($2 for seed, a day)
+wheat 1.5
+ledger line  jBody
+NO BUTTON /break ten acres/
+broken after Lindqvist 1.5
+commute offered early? false
+commute offered now? true
+ok: Twice in one day. You must like the company.
+after commute: st own commuted true
+pratt after ["Buy the lot between Duval's and Holloway's, $90.00","Buy the lot beside the doctor's, $75.00","Buy the lot east of the lumber yard, $80.00","Buy the railroad eighty across the creek, $240.00","Buy the railroad eighty on time, $60.00 down","Ask what the claim would fetch now","Sell homestead claim and dugout back to the railroad, $135.20"]
+jumper true
+pratt w/ jumper ["Contest the jumper at the land office, $10 in fares and fees","Buy the jumper off, $25"]
+ok: Still here, I see. What is it?
+after contest st claim jumper false
+fire choices Set a backfire against it | Fight it with a wet sack at th | Get into the dugout or the sod
+chose Set a backfire against it
+house after backfire {"kind":"shanty","stage":2,"started":0}
+far fire, no guard: house null toast A prairie fire ran through the breaks yesterday afternoon, and took your shanty and everyt
+far fire with guard: house {"kind":"sod","stage":3,"started":0}
+ok: Signed, sealed and in the morning mail. The receipt should come back i st pending mailDay 203
+after mail: st claim
+ok: Signed, sealed and in the morning mail. The receipt should come back i
+mail lost: st sale refund 1400
+lapsed st lapsed
+notebook tab true
+notebook text The traveler's notebook▾ Where you standPurse: $345.00 in cash. No bank account.What you are worth, all told: $345.00.What money can do: File on the quarter in 
+all open, length 5489 has table true
+status line Not settled yet: you must live on it within 0 more days. A sod house stands on it. 1.5 acres broken. A well. A plowed fireguard. 
+ERRORS 0 

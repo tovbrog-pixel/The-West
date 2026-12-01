@@ -1,0 +1,15 @@
+arrived: at denver town Denver Pacific depot, Denver
+landmarks with interiors 27 filler fronts 508 built 400 styles {"frame":85,"vacant":108,"warehouse":26,"stable":13,"brick2":85,"cabin":39,"frame2":42,"brick3":10,"house":66,"adobe":34}
+entered 27 of 27 
+streets walked: all clear
+blake bridge: reached z -745 label Blake Street, West Denver
+larimer bridge: reached z -745 label Larimer Street, West Denver
+bank away from a bridge stops you at z -509.8
+labels: Blake Street at G Street, Denver | Larimer Street at F Street, Denver | Holladay Street at E Street, Denver | F Street, Denver | Denver Pacific depot, Denver | Cherry Creek | Blake Street bridge, Cherry Creek | Freighters' camp, West Denver | South Platte River | West Denver
+room usable offered true
+slept: hour 6.50 day + 1 paid 250 offered again tonight false
+Tremont same night (already slept) true
+places listed 28 first Denver Pacific depotTrains east at five. Mr. Fenwick sells tickets. / American HouseBlake Street / Broadwell HouseLarimer Street
+loaded: at denver player 356 -300
+eastbound boarded: on true dir east train cols true
+ERRORS 0 

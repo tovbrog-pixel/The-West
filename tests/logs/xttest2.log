@@ -1,0 +1,33 @@
+ok: There. Your name in the ledger and five dollars to your credit. Money 
+ok: Entered and initialed.
+ok: To your credit. You'll sleep better for it.
+ok: Payable at sight at C. A. Cook & Co. in Denver. Sign it on the back on
+bank 8475 [{"id":1,"amt":2000,"on":"denver","st":"held","day":0}]
+teller Collect $20.00 on your draft|Buy a $20.00 draft on the Cattlemen's Bank, Bluestem (fee $0.25)|Buy a $50.00 draft on the Cattlemen's Bank, Bluestem (fee $0.50)
+ok: Thornbury's paper. Good as gold, and here's the gold. Or the greenback
+drafts paid
+fenwick Wire Walter Pike at Bluestem, $1|Wire the Cattlemen's Bank for $20.00 (telegram and exchange $1.20)|Wire the Cattlemen's Bank for $50.00 (telegram and exchange $1.50)
+ok: Gone over the wire. Thornbury will telegraph C. A. Cook & Co. and they
+wires [{"amt":2000,"to":"denver","ready":2010,"paid":false}] bal 6475
+teller next day Collect $20.00 wired from Bluestem|Buy a $20.00 draft on the Cattlemen's Bank, Bluestem (fee $0.25)|Buy a $50.00 draft on the Cattlemen's Bank, Bluestem (fee $0.50)
+ok: The Cattlemen's Bank confirms by wire. Sign here.
+ok: Into the bag. It goes out on the next train. An answer, if you get one
+mail btn Ask for your mail (1 letter)
+ok: One for you.
+read Your mailFrom Mrs. Gore, AbileneWhat a pleasure to have your letter. A room is two dollars. The cattlemen pay it without blinking; they're selling steers at thirty dollars a head. Write again when you
+friend {"abilene":true}
+ok: STOP PAYMENT DRAFT NUMBER 99. It goes to Bluestem and on to Kansas Cit
+stopped-> refunded bal 11475
+smith Ask about the trouble on Chapman Creek
+ok: A homesteader named McConnell shot his neighbor over cattle in the cor
+ok: Good. Seven, in front of the Cottage. I'll find you a horse. Leave you
+ride 1
+panel Chapman Creek
+chose Ride back to town
+smith alive true hurt true
+after load abilene Texas Street, Abilene @0,-44000
+voss Hire a horse for the ride to Denver, $8.00|Hire a horse for the ride to Fort Laramie, $7.00
+ok: Not with that wound. Get it seen to first.
+NO CHOICE /Push/
+end cheyenne Elephant Corral, Cheyenne @58,-20121
+ERRS 

@@ -1,0 +1,51 @@
+dorsey: Stage ticket to Central City, $4
+ok: Seven in the morning from this door. Six horses, and Pete Shanks drive
+tUp true
+board offered true
+at stage label The Central City stage, bound for Central City player -0.35 0.95 y 1.00 driver gcoach/sc_driver
+9:06 Stopped at Golden City
+10:30 The Central City stage, bound for Central City · next: the halfway house canyon true
+driver btns: Climb up and ride on the box with Pete
+arrived: at gold where Main Street, Central City root true
+gold residents 57
+at 10 out 49
+at 15 out 49
+at 21 out 17
+where 0 -250 Main Street, Central City y 0.0
+where 0 150 Gregory Street, Black Hawk y 0.0
+where -96 -150 The Gregory lode, Gilpin County y 25.0
+where 40 120 Boston & Colorado smelter, Black Hawk y 3.7
+where -48 -300 Spring Street, Central City y 0.0
+where 200 -200 The hillside above Central City y 141.3
+trevenna: Ask his leave to go down the Gregory and look | Work a shift tramming ore in the Gregory, $2.50
+ok: Trammer. You'll push a car from the face to the shaft and back, all da
+paid 250 h 17.5
+hank: Buy the Little Annie from Hank, $40
+ok: She's yours. The hole's up the north hill across from the Gunnell, wit
+claim {"kind":"good","day":2,"sacks":0,"known":false}
+work annie offered true
+sacks [1181]
+treg: Help Tregarthen sample ore at the smelter, $2 | Ask Tregarthen to assay a sample from the Little Annie, $1
+ok: A real vein. Pyrite with free gold in it. Not a bonanza, but honest or
+ashby: Sell 1 sack of ore to the smelter, $11.81
+ok: That's good ore. Bring me more like it.
+ore paid 1181
+vancleef: Offer Van Cleef the Little Annie | Salt the face with gold dust, then show it to Van Cleef ($10 of dust)
+ok: Splendid! Free gold showing on the face. A hundred and twenty, and I'l
+vc paid 15000 vc {"day":2,"salted":true,"caught":false}
+after assay: rep salter cold 33
+cushman (salter): Write a letter to Mr. Dorsey at Denver, 8¢ | Wire Mr. Dorsey at Denver, $1 | Hire a horse for the ride to Golden, $3.00 | Stage ticket to Denver, $4 | Offer to carry the express box down to Denver
+cushman (clean): Write a letter to Mr. Dorsey at Denver, 8¢ | Wire Mr. Dorsey at Denver, $1 | Hire a horse for the ride to Golden, $3.00 | Stage ticket to Denver, $4 | Carry the express box down to Denver tomorrow, $5 on delivery
+ok: Good. Be at the door at a quarter to seven. You'll ride inside with it
+ok: Seven tomorrow morning, from the door here.
+board down offered true
+carry true at stage
+holdup btns: Tell Pete to throw down the box
+ok: Twice in one day. You must like the company.
+carry after false
+arrived: at denver where Holladay Street, Denver
+denver knows today 
+denver knows next day salter
+dec day guess 100
+save/load  at denver
+ERRORS 0 

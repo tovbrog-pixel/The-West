@@ -1,0 +1,15 @@
+ok   window.__town.dbg.perf present with the changes on
+ok   aoonce, aovis and hidden on, inst off by default (aoonce aovis hidden)
+ok   one shadow-map render a frame with the changes on (1; 1715 draw calls)
+ok   the occlusion pass exists at Ultra (what aoonce acts on) and the overlay times the composer passes (Scene, Occlusion, Bloom, Sun shafts, Grade, Output)
+ok   two shadow-map renders a frame with every change off, live (2)
+ok   back to one after setAll(true) (1)
+ok   overlay closed
+page.evaluate: ReferenceError: o1a is not defined
+    at eval (eval at evaluate (:370:30), <anonymous>:1:66)
+    at UtilityScript.evaluate (<anonymous>:372:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at E (/home/claude/bluestem/Bluestem1870_project/tests/perftest.js:17:20)
+    at /home/claude/bluestem/Bluestem1870_project/tests/perftest.js:41:17 {
+  log: []
+}

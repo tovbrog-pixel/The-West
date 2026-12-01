@@ -1,0 +1,375 @@
+» agent at kcstreet levee hidden false y 0.00
+» agent buttons ["Buy passage to St. Louis"]
+» ok: Cabin, deck, or deck and carry wood? Here's the card of fares.
+» choices ["Cabin passage, $12.00","Deck passage, $6.00","Deck passage with wooding, $3.00","Not today"]
+» chose Cabin passage, $12.00
+» ticket {"dir":"down","cls":"cabin"}
+» board usable true
+» used Board the St. Louis boat (the agent sells passage)
+» aboard: at river phase dock cls cabin stop kc until 10.00 label Your stateroom, the Hattie May, at Kansas City
+» player y 4.60 fy 4.6 pos 3.4 4.7
+» stage angle -0.035 stageOn true set on true
+»   floor at x=-3 z -31 1.10
+»   floor at x=-3 z -34 1.14
+»   floor at x=-3 z -38 0.99
+»   floor at x=-3 z -42 0.83
+»   floor at x=-3 z -44.3 0.74
+»   floor at x=-3 z -46 0.81
+»   floor at x=-3 z -60 0.00
+»   floor at x=-3 z -72 0.00
+»   floor at x=-3 z -82 0.30
+»   floor beside the stage x=+3 z -38 0.00
+»   floor beside the stage x=+3 z -42 0.00
+» water edge collider pushes back to z -44.70
+» stage gap lets through: z -44.10
+»   floor main 1.10
+»   floor boiler porch 4.60
+»   floor saloon 4.60
+»   floor hurricane 8.00
+»   floor texas roof 10.40
+»   floor pilot house 10.40
+»   floor my room 4.60
+»   floor forward stair mid 3.10
+» saloon centre is clear -12.00
+» main deck under the saloon pushed out of boilers? z -9.30 x 0.00
+» aboard 11 visible 11 capt@8.0 pilot@10.4 clerk@4.6 gus@4.6 lyle@4.6 vane@4.6 morrow@4.6 kehoe@1.1 haldane@1.1 ned@1.1 mulcahy@1.1
+» crew inside a collider 3 rv_clerk@-3.5,-13.0 rv_vane@0.0,-8.8 rv_morrow@-4.1,25.7
+»    rv_gus bar ["Whiskey, 15¢","A brandy smash, 25¢"]
+»    rv_capt capt ["Ask when we will make St. Louis"]
+»    rv_clerk clerk []
+»    rv_pilot pilot ["Ask him about the river ahead"]
+»    rv_vane gamb ["Sit in at his game"]
+»    rv_ned ned ["Ask him to sing one"]
+»    rv_kehoe mate []
+» at 10: phase leave anim leave stageOn false
+» running: phase run PHI 0 LAM 0 set true
+» mile went 0.02 -> 0.420 in 2.0 game min; U 1221 chunks 12
+»     [0] run||river mile 0.4 h 9.94
+»     [1] fade||river mile 26.0 h 12.07
+»     [2] round|a woodyard|river mile 26.0 h 12.07
+»     [3] dock|a woodyard|river mile 26.0 h 12.07
+»     [4] leave||river mile 26.0 h 12.66
+»     [5] run||river mile 26.0 h 12.66
+»     [6] round|Lexington|river mile 52.0 h 14.83
+»     [7] dock|Lexington|river mile 52.0 h 14.83
+»     [8] leave||river mile 52.0 h 15.50
+»     [9] run||river mile 52.0 h 15.50
+»     [10] fade||river mile 78.0 h 17.67
+»     [11] round|Waverly|river mile 78.0 h 17.67
+»     [12] dock|Waverly|river mile 78.0 h 17.67
+»     [13] leave||river mile 78.0 h 18.01
+»     [14] run||river mile 78.0 h 18.01
+»     [15] fade||river mile 85.3 h 18.62
+»     [16] round|the bank|river mile 85.3 h 18.62
+»     [17] dock|the bank|river mile 85.3 h 18.62
+»     [18] leave||river mile 85.3 h 6.26
+»     [19] run||river mile 85.3 h 6.26
+»     [20] fade||river mile 96.0 h 7.15
+»     [21] round|a woodyard|river mile 96.0 h 7.15
+»     [22] dock|a woodyard|river mile 96.0 h 7.15
+»     [23] leave||river mile 96.0 h 7.74
+»     [24] run||river mile 96.0 h 7.74
+»     [25] fade||river mile 128.0 h 10.41
+»     [26] round|a woodyard|river mile 128.0 h 10.41
+»     [27] dock|a woodyard|river mile 128.0 h 10.41
+»     [28] leave||river mile 128.0 h 11.00
+»     [29] run||river mile 128.0 h 11.00
+»     [30] fade||river mile 149.0 h 12.75
+»     [31] round|Glasgow|river mile 149.0 h 12.75
+»     [32] dock|Glasgow|river mile 149.0 h 12.75
+»     [33] leave||river mile 149.0 h 13.26
+»     [34] run||river mile 149.0 h 13.26
+»     [35] fade||river mile 162.0 h 14.34
+»     [36] round|a woodyard|river mile 162.0 h 14.34
+»     [37] dock|a woodyard|river mile 162.0 h 14.34
+»     [38] leave||river mile 162.0 h 14.93
+»     [39] run||river mile 162.0 h 14.93
+»     [40] fade||river mile 175.0 h 16.02
+»     [41] round|Arrow Rock|river mile 175.0 h 16.02
+»     [42] dock|Arrow Rock|river mile 175.0 h 16.02
+»     [43] leave||river mile 175.0 h 16.36
+»     [44] run||river mile 175.0 h 16.36
+»     [45] fade||river mile 180.0 h 16.78
+»     [46] round|Boonville|river mile 180.0 h 16.78
+»     [47] dock|Boonville|river mile 180.0 h 16.78
+»     [48] leave||river mile 180.0 h 17.45
+»     [49] run||river mile 180.0 h 17.45
+»     [50] round|Rocheport|river mile 192.0 h 18.45
+»     [51] dock|Rocheport|river mile 192.0 h 18.45
+»     [52] leave||river mile 192.0 h 6.26
+»     [53] run||river mile 192.0 h 6.26
+»     [54] round|a woodyard|river mile 214.0 h 8.09
+»     [55] dock|a woodyard|river mile 214.0 h 8.09
+»     [56] leave||river mile 214.0 h 8.68
+»     [57] run||river mile 214.0 h 8.68
+»     [58] fade||river mile 238.0 h 10.68
+»     [59] round|Jefferson City|river mile 238.0 h 10.68
+»     [60] dock|Jefferson City|river mile 238.0 h 10.68
+»     [61] leave||river mile 238.0 h 11.44
+»     [62] run||river mile 238.0 h 11.44
+»     [63] fade||river mile 262.0 h 13.44
+»     [64] round|a woodyard|river mile 262.0 h 13.44
+»     [65] dock|a woodyard|river mile 262.0 h 13.44
+»     [66] leave||river mile 262.0 h 14.03
+»     [67] run||river mile 262.0 h 14.03
+»     [68] fade||river mile 286.0 h 16.03
+»     [69] round|Hermann|river mile 286.0 h 16.03
+»     [70] dock|Hermann|river mile 286.0 h 16.03
+»     [71] leave||river mile 286.0 h 16.54
+»     [72] run||river mile 286.0 h 16.54
+»     [73] round|a woodyard|river mile 302.0 h 17.88
+»     [74] dock|a woodyard|river mile 302.0 h 17.88
+»     [75] leave||river mile 302.0 h 18.47
+»     [76] run||river mile 302.0 h 18.47
+»     [77] round|the bank|river mile 303.8 h 18.62
+»     [78] dock|the bank|river mile 303.8 h 18.62
+»     [79] leave||river mile 303.8 h 6.26
+»     [80] run||river mile 303.8 h 6.26
+»     [81] round|Washington|river mile 318.0 h 7.44
+»     [82] dock|Washington|river mile 318.0 h 7.44
+»     [83] leave||river mile 318.0 h 7.87
+»     [84] run||river mile 318.0 h 7.87
+»     [85] fade||river mile 340.0 h 9.70
+»     [86] round|a woodyard|river mile 340.0 h 9.70
+»     [87] dock|a woodyard|river mile 340.0 h 9.70
+»     [88] leave||river mile 340.0 h 10.29
+»     [89] run||river mile 340.0 h 10.29
+»     [90] fade||river mile 360.0 h 11.96
+»     [91] round|St. Charles|river mile 360.0 h 11.96
+»     [92] dock|St. Charles|river mile 360.0 h 11.96
+»     [93] leave||river mile 360.0 h 12.47
+»     [94] run||river mile 360.0 h 12.47
+»     [95] fade||river mile 378.0 h 13.97
+»     [96] round|a woodyard|river mile 378.0 h 13.97
+»     [97] dock|a woodyard|river mile 378.0 h 13.97
+»     [98] leave||river mile 378.0 h 14.56
+»     [99] run||river mile 378.0 h 14.56
+»     [100] round|St. Louis|river mile 405.0 h 16.81
+» stops a woodyard@26, Lexington@52, Waverly@78, the bank@85, a woodyard@96, a woodyard@128, Glasgow@149, a woodyard@162, Arrow Rock@175, Boonville@180, Rocheport@192, a woodyard@214, Jefferson City@238, a woodyard@262, Hermann@286, a woodyard@302, the bank@304, Washington@318, a woodyard@340, St. Charles@360, a woodyard@378
+» nights tied up 2 events 0 at stl mile 405.0 day 3 hour 16.81
+» label The forecastle, the Hattie May, at St. Louis
+» StL usables Take the Pacific Railroad to Kansas City, $12.50 | Book passage up the river to Kansas City | Look up the river at the bridge works
+» used Take the Pacific Railroad to Kansas City, $12.50
+» after rail: at kc paid 1250 label The Kansas Pacific yards, West Bottoms
+» upriver: phase dock dir up mile 405 until hr 16.00
+» deck passenger in saloon pushed to z -16.2
+»     up [0] dock|St. Louis mile 405.0
+»     up [5] dock|the bank mile 389.4
+»     up [10] dock|a woodyard mile 378.0
+»   wood usable here true
+»    used Carry cordwood aboard with the deck hands
+»   back aboard -31.2 woodDone 378
+» up stops 3 St. Louis@405, the bank@389, a woodyard@378 ... at kc woodOwed 0 cls 
+» used Walk up the levee into Kansas City
+» ashore in KC: at kc label The levee, Missouri River
+» at Lexington phase dock
+» on the levee: label The levee, the Hattie May, at Lexington pie usable false
+» stranded phase stranded choices ["Hire a horse and ride across the neck of the bend to Waverly, $2","Wait for tomorrow's packet, deck passage on, $5.23","Wait for tomorrow's packet, cabin passage on, $11.51"]
+» chose Wait for tomorrow's packet, deck passage on, $5.23
+» rejoined: boat Kate Kearney phase dock stop Lexington cls deck aboard z -31.5 boat visible true
+»    snag #0 Go below and work the pumps with the dec -> You are paid $3.00. Fare returned for working the pumps on the Kate Ke
+»    snag #1 Get your things and stand by the yawl -> You stand by the yawl with your bag in your arms, ready to go, while t
+»    snag #2 Stay where you are and let the crew see  -> The pumps gain on it. The carpenter patches the hole with a mattress a
+»    bar #0 Lend a hand at the capstan bars -> The bell! Five minutes and she backs off.
+»    bar #1 Wait it out in the saloon or on the guar -> Grasshoppering, the old hands call it. It takes 5.7 hours of shouting 
+»    race #0 Bet five dollars with a man on her guard -> Neck and neck for six miles, and then the Ella Mason walks away from y
+»    race #1 Stand forward and cheer her on -> Neck and neck for six miles, the whole boat shaking and the chimneys r
+»    race #2 Go aft, as far from the boilers as you c -> You go aft to the ladies' cabin and the stern guards, where the old tr
+» pilot ok: Now that's handsome. Tell you what: in a good straight reach I'll let  ok true
+» wheel usable true
+» used Take the wheel
+» chose Do exactly as he says, a spoke at a time
+» vane ok: By all means. Draw up a chair.
+» chose Watch his hands for a while before you sit in
+» chose Tell the captain quietly
+» cheated 1
+» after load: at river mile 78 phase round chunks 11
+» maps drawn
+agent at kcstreet levee hidden false y 0.00
+agent buttons ["Buy passage to St. Louis"]
+ok: Cabin, deck, or deck and carry wood? Here's the card of fares.
+choices ["Cabin passage, $12.00","Deck passage, $6.00","Deck passage with wooding, $3.00","Not today"]
+chose Cabin passage, $12.00
+ticket {"dir":"down","cls":"cabin"}
+board usable true
+used Board the St. Louis boat (the agent sells passage)
+aboard: at river phase dock cls cabin stop kc until 10.00 label Your stateroom, the Hattie May, at Kansas City
+player y 4.60 fy 4.6 pos 3.4 4.7
+stage angle -0.035 stageOn true set on true
+  floor at x=-3 z -31 1.10
+  floor at x=-3 z -34 1.14
+  floor at x=-3 z -38 0.99
+  floor at x=-3 z -42 0.83
+  floor at x=-3 z -44.3 0.74
+  floor at x=-3 z -46 0.81
+  floor at x=-3 z -60 0.00
+  floor at x=-3 z -72 0.00
+  floor at x=-3 z -82 0.30
+  floor beside the stage x=+3 z -38 0.00
+  floor beside the stage x=+3 z -42 0.00
+water edge collider pushes back to z -44.70
+stage gap lets through: z -44.10
+  floor main 1.10
+  floor boiler porch 4.60
+  floor saloon 4.60
+  floor hurricane 8.00
+  floor texas roof 10.40
+  floor pilot house 10.40
+  floor my room 4.60
+  floor forward stair mid 3.10
+saloon centre is clear -12.00
+main deck under the saloon pushed out of boilers? z -9.30 x 0.00
+aboard 11 visible 11 capt@8.0 pilot@10.4 clerk@4.6 gus@4.6 lyle@4.6 vane@4.6 morrow@4.6 kehoe@1.1 haldane@1.1 ned@1.1 mulcahy@1.1
+crew inside a collider 3 rv_clerk@-3.5,-13.0 rv_vane@0.0,-8.8 rv_morrow@-4.1,25.7
+   rv_gus bar ["Whiskey, 15¢","A brandy smash, 25¢"]
+   rv_capt capt ["Ask when we will make St. Louis"]
+   rv_clerk clerk []
+   rv_pilot pilot ["Ask him about the river ahead"]
+   rv_vane gamb ["Sit in at his game"]
+   rv_ned ned ["Ask him to sing one"]
+   rv_kehoe mate []
+at 10: phase leave anim leave stageOn false
+running: phase run PHI 0 LAM 0 set true
+mile went 0.02 -> 0.420 in 2.0 game min; U 1221 chunks 12
+    [0] run||river mile 0.4 h 9.94
+    [1] fade||river mile 26.0 h 12.07
+    [2] round|a woodyard|river mile 26.0 h 12.07
+    [3] dock|a woodyard|river mile 26.0 h 12.07
+    [4] leave||river mile 26.0 h 12.66
+    [5] run||river mile 26.0 h 12.66
+    [6] round|Lexington|river mile 52.0 h 14.83
+    [7] dock|Lexington|river mile 52.0 h 14.83
+    [8] leave||river mile 52.0 h 15.50
+    [9] run||river mile 52.0 h 15.50
+    [10] fade||river mile 78.0 h 17.67
+    [11] round|Waverly|river mile 78.0 h 17.67
+    [12] dock|Waverly|river mile 78.0 h 17.67
+    [13] leave||river mile 78.0 h 18.01
+    [14] run||river mile 78.0 h 18.01
+    [15] fade||river mile 85.3 h 18.62
+    [16] round|the bank|river mile 85.3 h 18.62
+    [17] dock|the bank|river mile 85.3 h 18.62
+    [18] leave||river mile 85.3 h 6.26
+    [19] run||river mile 85.3 h 6.26
+    [20] fade||river mile 96.0 h 7.15
+    [21] round|a woodyard|river mile 96.0 h 7.15
+    [22] dock|a woodyard|river mile 96.0 h 7.15
+    [23] leave||river mile 96.0 h 7.74
+    [24] run||river mile 96.0 h 7.74
+    [25] fade||river mile 128.0 h 10.41
+    [26] round|a woodyard|river mile 128.0 h 10.41
+    [27] dock|a woodyard|river mile 128.0 h 10.41
+    [28] leave||river mile 128.0 h 11.00
+    [29] run||river mile 128.0 h 11.00
+    [30] fade||river mile 149.0 h 12.75
+    [31] round|Glasgow|river mile 149.0 h 12.75
+    [32] dock|Glasgow|river mile 149.0 h 12.75
+    [33] leave||river mile 149.0 h 13.26
+    [34] run||river mile 149.0 h 13.26
+    [35] fade||river mile 162.0 h 14.34
+    [36] round|a woodyard|river mile 162.0 h 14.34
+    [37] dock|a woodyard|river mile 162.0 h 14.34
+    [38] leave||river mile 162.0 h 14.93
+    [39] run||river mile 162.0 h 14.93
+    [40] fade||river mile 175.0 h 16.02
+    [41] round|Arrow Rock|river mile 175.0 h 16.02
+    [42] dock|Arrow Rock|river mile 175.0 h 16.02
+    [43] leave||river mile 175.0 h 16.36
+    [44] run||river mile 175.0 h 16.36
+    [45] fade||river mile 180.0 h 16.78
+    [46] round|Boonville|river mile 180.0 h 16.78
+    [47] dock|Boonville|river mile 180.0 h 16.78
+    [48] leave||river mile 180.0 h 17.45
+    [49] run||river mile 180.0 h 17.45
+    [50] round|Rocheport|river mile 192.0 h 18.45
+    [51] dock|Rocheport|river mile 192.0 h 18.45
+    [52] leave||river mile 192.0 h 6.26
+    [53] run||river mile 192.0 h 6.26
+    [54] round|a woodyard|river mile 214.0 h 8.09
+    [55] dock|a woodyard|river mile 214.0 h 8.09
+    [56] leave||river mile 214.0 h 8.68
+    [57] run||river mile 214.0 h 8.68
+    [58] fade||river mile 238.0 h 10.68
+    [59] round|Jefferson City|river mile 238.0 h 10.68
+    [60] dock|Jefferson City|river mile 238.0 h 10.68
+    [61] leave||river mile 238.0 h 11.44
+    [62] run||river mile 238.0 h 11.44
+    [63] fade||river mile 262.0 h 13.44
+    [64] round|a woodyard|river mile 262.0 h 13.44
+    [65] dock|a woodyard|river mile 262.0 h 13.44
+    [66] leave||river mile 262.0 h 14.03
+    [67] run||river mile 262.0 h 14.03
+    [68] fade||river mile 286.0 h 16.03
+    [69] round|Hermann|river mile 286.0 h 16.03
+    [70] dock|Hermann|river mile 286.0 h 16.03
+    [71] leave||river mile 286.0 h 16.54
+    [72] run||river mile 286.0 h 16.54
+    [73] round|a woodyard|river mile 302.0 h 17.88
+    [74] dock|a woodyard|river mile 302.0 h 17.88
+    [75] leave||river mile 302.0 h 18.47
+    [76] run||river mile 302.0 h 18.47
+    [77] round|the bank|river mile 303.8 h 18.62
+    [78] dock|the bank|river mile 303.8 h 18.62
+    [79] leave||river mile 303.8 h 6.26
+    [80] run||river mile 303.8 h 6.26
+    [81] round|Washington|river mile 318.0 h 7.44
+    [82] dock|Washington|river mile 318.0 h 7.44
+    [83] leave||river mile 318.0 h 7.87
+    [84] run||river mile 318.0 h 7.87
+    [85] fade||river mile 340.0 h 9.70
+    [86] round|a woodyard|river mile 340.0 h 9.70
+    [87] dock|a woodyard|river mile 340.0 h 9.70
+    [88] leave||river mile 340.0 h 10.29
+    [89] run||river mile 340.0 h 10.29
+    [90] fade||river mile 360.0 h 11.96
+    [91] round|St. Charles|river mile 360.0 h 11.96
+    [92] dock|St. Charles|river mile 360.0 h 11.96
+    [93] leave||river mile 360.0 h 12.47
+    [94] run||river mile 360.0 h 12.47
+    [95] fade||river mile 378.0 h 13.97
+    [96] round|a woodyard|river mile 378.0 h 13.97
+    [97] dock|a woodyard|river mile 378.0 h 13.97
+    [98] leave||river mile 378.0 h 14.56
+    [99] run||river mile 378.0 h 14.56
+    [100] round|St. Louis|river mile 405.0 h 16.81
+stops a woodyard@26, Lexington@52, Waverly@78, the bank@85, a woodyard@96, a woodyard@128, Glasgow@149, a woodyard@162, Arrow Rock@175, Boonville@180, Rocheport@192, a woodyard@214, Jefferson City@238, a woodyard@262, Hermann@286, a woodyard@302, the bank@304, Washington@318, a woodyard@340, St. Charles@360, a woodyard@378
+nights tied up 2 events 0 at stl mile 405.0 day 3 hour 16.81
+label The forecastle, the Hattie May, at St. Louis
+StL usables Take the Pacific Railroad to Kansas City, $12.50 | Book passage up the river to Kansas City | Look up the river at the bridge works
+used Take the Pacific Railroad to Kansas City, $12.50
+after rail: at kc paid 1250 label The Kansas Pacific yards, West Bottoms
+upriver: phase dock dir up mile 405 until hr 16.00
+deck passenger in saloon pushed to z -16.2
+    up [0] dock|St. Louis mile 405.0
+    up [5] dock|the bank mile 389.4
+    up [10] dock|a woodyard mile 378.0
+  wood usable here true
+   used Carry cordwood aboard with the deck hands
+  back aboard -31.2 woodDone 378
+up stops 3 St. Louis@405, the bank@389, a woodyard@378 ... at kc woodOwed 0 cls 
+used Walk up the levee into Kansas City
+ashore in KC: at kc label The levee, Missouri River
+at Lexington phase dock
+on the levee: label The levee, the Hattie May, at Lexington pie usable false
+stranded phase stranded choices ["Hire a horse and ride across the neck of the bend to Waverly, $2","Wait for tomorrow's packet, deck passage on, $5.23","Wait for tomorrow's packet, cabin passage on, $11.51"]
+chose Wait for tomorrow's packet, deck passage on, $5.23
+rejoined: boat Kate Kearney phase dock stop Lexington cls deck aboard z -31.5 boat visible true
+   snag #0 Go below and work the pumps with the dec -> You are paid $3.00. Fare returned for working the pumps on the Kate Ke
+   snag #1 Get your things and stand by the yawl -> You stand by the yawl with your bag in your arms, ready to go, while t
+   snag #2 Stay where you are and let the crew see  -> The pumps gain on it. The carpenter patches the hole with a mattress a
+   bar #0 Lend a hand at the capstan bars -> The bell! Five minutes and she backs off.
+   bar #1 Wait it out in the saloon or on the guar -> Grasshoppering, the old hands call it. It takes 5.7 hours of shouting 
+   race #0 Bet five dollars with a man on her guard -> Neck and neck for six miles, and then the Ella Mason walks away from y
+   race #1 Stand forward and cheer her on -> Neck and neck for six miles, the whole boat shaking and the chimneys r
+   race #2 Go aft, as far from the boilers as you c -> You go aft to the ladies' cabin and the stern guards, where the old tr
+pilot ok: Now that's handsome. Tell you what: in a good straight reach I'll let  ok true
+wheel usable true
+used Take the wheel
+chose Do exactly as he says, a spoke at a time
+vane ok: By all means. Draw up a chair.
+chose Watch his hands for a while before you sit in
+chose Tell the captain quietly
+cheated 1
+after load: at river mile 78 phase round chunks 11
+maps drawn
+ERRORS 0 

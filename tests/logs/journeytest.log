@@ -1,0 +1,60 @@
+Mulroney Denver button true
+Pruitt Denver button true
+ok: Denver. The westbound leaves at twenty past three and gets i ticket Denver
+boarded at Hays: ride true dest Denver
+journey on true dir west player z rel -1.1 y 1.15 inTrain true label Kansas Pacific, westbound · next: open plains
+walked aisle to z 46.7 x 0.10 still aboard true y 1.15
+pushed sideways while moving: aboard true x 0.95
+aboard jcond:12.7 jporter:45.9 jbutch:29.3 jdrum:18.9 jgamb:21.8 jlady:1.4 jcorn:4.2 jober:7.0 jfrau:3.3 jlotte:3.3
+station people hidden true
+porter ["A lower berth for the night, $2"]
+ok: Lower six. I'll make it up at nine. Clean sheets and a curta berth true paid 200
+butcher ["A Kansas City paper, 10¢","Peppermints, 5¢"]
+seven-up 60 games: won 30 lost 30
+stops dep:hays@15.33 herd:herd@16.40 stop:water@18.00 stop:wallace@21.50 stop:kitcarson@1.50 stop:section@6.50 end:denver@9.50
+braking for herd: speed 0.4
+herd stop: Stopped for buffalo on the track herd visible true steps blocked true
+shoot usable true
+used ammo 4 purse change -100 again? false
+Mrs Hartwell now: Oh. It's you.
+water stop label Stopped at a wood-and-water stop set visible true steps blocked false
+stepped down: x 5.80 y 0.30 inTrain false
+walk toward tank: x 14.20 (tank collider at 6.8)
+train left without you: missed water train visible false x 14.2 next water arr day 1
+wait usable true
+used
+next day 1 missed false train visible true stop Stopped at a wood-and-water stop
+back aboard true x -0.95 y 1.15
+doze usable true
+used
+woke at Stopped at Fort Wallace hours awake after doze 6.0
+Nora visible true at 17.3 10.0
+ok: Antelope steak, potatoes, pie and coffee. Eat; you have ten  hunger 0.00 paid 75
+KC: ruskin true baca true ruskin btns ["Help Ruskin load his store onto the flatcar, $2","Buy his last ten plugs of tobacco, $2"]
+ok: Good man. Take the other end. Mind your fingers and mind the
+help: + 200 minutes 15
+baca ["Sell Baca a buffalo robe, $9"]
+ok: Bueno. In Santa Fe this robe sleeps a priest warm all winter + 900 robes 0
+ok: Fifty cents a plug in Hays. Twenty cents here, because I'd r tobacco 10 again? false
+in Pullman true berth usable true
+used
+berth awake hrs 0.0 dahl visible true dahl btns ["Breakfast at the section house, 50¢","A cup of coffee, 10¢"]
+woke at Stopped at a section house hour 6.52 awake hrs 0.0 mountain opacity 0.59
+saved journey key true on true
+approach Denver: speed 1.5 set z -6 mtn 1.00
+Denver: at denver on false player 3.9 14.0 y 0.30 label Denver Pacific depot, Denver
+passengers hidden true agent true
+walk east toward city x 3.9
+walk west to track x -0.95
+agent btns ["Ticket to Hays City, $24.00","Ticket to Bluestem, $27.60","Ticket to Cheyenne, $10.60","Dinner at the depot lunch counter, 50¢","Write a letter to Walter Pruitt at Bluestem, 8¢","Wire Walter Pruitt at Bluestem, $1","Write a letter to Frank Mulroney at Bluestem, 8¢","Wire Frank Mulroney at Bluestem, $1","Ask about the railroad to Golden"]
+ok: Through to Bluestem, changing nothing; she stops at Hays and paid 2760 dt Bluestem
+bench usable false
+used
+after bench hour 16.55 train here true
+boarded eastbound car true
+eastbound: on true dir east ticketDest Bluestem stops denver@17.0 section@19.0 kitcarson@23.0 wallace@2.5 water@6.5 herd@8.0 hays@11.0
+mountains behind, 30 min out 0.83
+back at Hays: on false z 3000 x -128.4 ticket Bluestem town label Kansas Pacific Railway, Hays City
+no ticket, $30: on true purse 500
+loaded: on true train visible true label Stopped at a section house
+ERRORS 0 

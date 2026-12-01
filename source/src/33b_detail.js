@@ -1,0 +1,64 @@
+/* =================== REALISM: sky dome, clouds, environment, prairie, street wear =================== */
+const SKY={dome:null,clouds:[],envT:0,grassMat:null,top:new THREE.Color(),hor:new THREE.Color()};
+function buildSkyDome(){
+  const g=new THREE.SphereGeometry(1500,32,16); const mat=new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,fog:false,uniforms:{top:{value:new THREE.Color(0x4a7ab8)},hor:{value:new THREE.Color(0xc8dcec)},sunDir:{value:new THREE.Vector3(0,1,0)},sunCol:{value:new THREE.Color(0xfff0d0)},sunAmt:{value:1}},
+    vertexShader:'varying vec3 vP; void main(){ vP=normalize(position); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
+    fragmentShader:'uniform vec3 top; uniform vec3 hor; uniform vec3 sunDir; uniform vec3 sunCol; uniform float sunAmt; varying vec3 vP; void main(){ float h=max(vP.y,0.0); vec3 c=mix(hor,top,pow(h,0.55)); if(vP.y<0.0) c=hor; float s=max(dot(normalize(vP),normalize(sunDir)),0.0); c+=sunCol*(pow(s,600.0)*2.5+pow(s,12.0)*0.25)*sunAmt; gl_FragColor=vec4(c,1.0);\n#include <colorspace_fragment>\n}'});
+  SKY.dome=new THREE.Mesh(g,mat); SKY.dome.renderOrder=-10; SKY.dome.frustumCulled=false; scene.add(SKY.dome);
+  camera.far=2400; camera.updateProjectionMatrix();
+  const cloudTex=[0,1,2].map(v=>ctex(256,128,(gx,w,h)=>{ gx.clearRect(0,0,w,h); for(let i=0;i<26;i++){ const x=w*0.15+R()*w*0.7, y=h*0.35+R()*h*0.35, r=14+R()*30; const gr=gx.createRadialGradient(x,y,0,x,y,r); gr.addColorStop(0,'rgba(255,255,255,0.9)'); gr.addColorStop(0.6,'rgba(250,250,252,0.5)'); gr.addColorStop(1,'rgba(240,242,246,0)'); gx.fillStyle=gr; gx.beginPath(); gx.arc(x,y,r,0,7); gx.fill(); } const gr2=gx.createLinearGradient(0,0,0,h); gr2.addColorStop(0.45,'rgba(0,0,0,0)'); gr2.addColorStop(1,'rgba(90,100,120,0.25)'); gx.globalCompositeOperation='source-atop'; gx.fillStyle=gr2; gx.fillRect(0,0,w,h); }));
+  for(let i=0;i<34;i++){ const m=new THREE.SpriteMaterial({map:cloudTex[i%3],transparent:true,depthWrite:false,fog:false,opacity:0.9}); const sp=new THREE.Sprite(m); const a=R()*PI*2, r=300+R()*900; sp.position.set(Math.cos(a)*r,180+R()*160,Math.sin(a)*r); const sc=180+R()*260; sp.scale.set(sc,sc*0.42,1); sp.renderOrder=-5; scene.add(sp); SKY.clouds.push(sp); }
+  if(FULLGFX){ const pm=new THREE.PMREMGenerator(renderer); const es=new THREE.Scene(); const eg=new THREE.SphereGeometry(10,32,16); const cols=[]; const pos=eg.attributes.position; for(let i=0;i<pos.count;i++){ const y=pos.getY(i)/10; const c=y>0?new THREE.Color(0xd6d4cc).lerp(new THREE.Color(0xa9b4c0),y):new THREE.Color(0x9a8668); cols.push(c.r,c.g,c.b); } eg.setAttribute('color',new THREE.Float32BufferAttribute(cols,3)); es.add(new THREE.Mesh(eg,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.BackSide}))); const sunM=new THREE.Mesh(new THREE.SphereGeometry(1.2,8,6),new THREE.MeshBasicMaterial({color:0xfff4d8})); sunM.position.set(4,7,-5); es.add(sunM); scene.environment=pm.fromScene(es,0.02).texture; pm.dispose(); }
+}
+const _cA=new THREE.Color(), _cB=new THREE.Color();
+function updateSkyDome(dt,h){ if(!SKY.dome) return; SKY.dome.position.copy(camera.position); const bg=scene.background; const u=SKY.dome.material.uniforms;
+  _cA.copy(bg).multiplyScalar(0.62); _cA.b=Math.min(1,_cA.b*1.25+0.03); u.top.value.lerp(_cA,0.2); _cB.copy(bg).lerp(new THREE.Color(0xffffff),0.18*(1-nightF)); u.hor.value.lerp(_cB,0.2);
+  u.sunDir.value.copy(sun.position).sub(sun.target.position).normalize(); u.sunAmt.value=1-nightF; u.sunCol.value.setHex(nightF>0.3?0x9fb4e0:0xfff0d0);
+  const day=1-nightF; for(const c of SKY.clouds){ c.position.x+=dt*1.6; if(c.position.x>1300) c.position.x=-1300; c.material.color.setRGB(lerp(0.25,1,day),lerp(0.28,0.98,day),lerp(0.35,0.96,day)); if(day>0.05&&day<0.7){ c.material.color.lerp(new THREE.Color(0xffb27a),0.35*(1-Math.abs(day-0.35)/0.35)); } c.material.opacity=lerp(0.35,0.92,day)*(1-(WEATHER?WEATHER.k*0.0:0)); }
+  if(FULLGFX){ SKY.envT-=dt; if(SKY.envT<0){ SKY.envT=0.7; const v=0.1+0.4*(1-nightF); for(const m of MATS) if(m.isMeshStandardMaterial) m.envMapIntensity=(m===M.glass||m===M.mirror)?v*2.2:v; for(const m of matCache.values()) if(m.isMeshStandardMaterial) m.envMapIntensity=v*0.8; } }
+  if(SKY.grassMat && SKY.grassMat.userData.shader) SKY.grassMat.userData.shader.uniforms.uTime.value=performance.now()/1000;
+}
+function grassBlades(){ // a clump of curved blades
+  const pos=[], nrm=[]; const blades=7; for(let b=0;b<blades;b++){ const a=R()*PI*2, lean=0.15+R()*0.35, hgt=0.32+R()*0.38, w=0.025+R()*0.02; const ox=(R()-0.5)*0.12, oz=(R()-0.5)*0.12; const dx=Math.cos(a), dz=Math.sin(a); const px=-dz, pz=dx;
+    const p0=[ox+px*w,0,oz+pz*w], p1=[ox-px*w,0,oz-pz*w], p2=[ox+dx*lean*0.5+px*w*0.5,hgt*0.6,oz+dz*lean*0.5+pz*w*0.5], p3=[ox+dx*lean*0.5-px*w*0.5,hgt*0.6,oz+dz*lean*0.5-pz*w*0.5], p4=[ox+dx*lean,hgt,oz+dz*lean];
+    for(const t of [[p0,p1,p2],[p1,p3,p2],[p2,p3,p4]]){ for(const v of t){ pos.push(...v); nrm.push(dx*0.3,0.9,dz*0.3); } } }
+  const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3)); g.setAttribute('normal',new THREE.Float32BufferAttribute(nrm,3)); return g; }
+function buildPrairie(){
+  const geo=grassBlades(); const mat=FULLGFX?new THREE.MeshStandardMaterial({color:0xffffff,roughness:0.95,side:THREE.DoubleSide}):new THREE.MeshLambertMaterial({color:0xffffff,side:THREE.DoubleSide});
+  mat.onBeforeCompile=sh=>{ sh.uniforms.uTime={value:0}; sh.vertexShader='uniform float uTime;\n'+sh.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n vec4 wp0=instanceMatrix*vec4(0.0,0.0,0.0,1.0); float hh=position.y; transformed.x+=sin(uTime*1.6+wp0.x*0.21+wp0.z*0.13)*0.09*hh; transformed.z+=cos(uTime*1.25+wp0.x*0.17)*0.05*hh;'); mat.userData.shader=sh; }; SKY.grassMat=mat;
+  const N=24000*GRASSK; const im=new THREE.InstancedMesh(geo,mat,N); const m=new THREE.Matrix4(), q=new THREE.Quaternion(), c=new THREE.Color(); let k=0, tries=0;
+  const bad=(x,z)=>{ if(Math.abs(z)<17&&x>-125&&x<125) return true; if(x>-268&&x<-162&&z>162&&z<248) return true; if(Math.abs(x-TRAIN_X)<3.5) return true; if(z>CREEK.z0-1.2&&z<CREEK.z1+1.2) return true; if(Math.hypot(x-HIDE.x,z-HIDE.z)<10) return true; if(x>49&&x<69&&z>-41&&z<-13) return true; if(x>-172&&x<-128&&z>8&&z<48) return true; for(const b of BUILDINGS){ const a=b.aabb; if(x>a.x0-1.2&&x<a.x1+1.2&&z>a.z0-1.2&&z<a.z1+1.2) return true; } return false; };
+  while(k<N && tries<N*6){ tries++; const r=Math.pow(R(),0.6)*360, a=R()*PI*2; const x=-40+Math.cos(a)*r, z=Math.sin(a)*r*0.95; if(bad(x,z)) continue; const s=0.7+R()*0.9; q.setFromEuler(new THREE.Euler(0,R()*6.28,0)); m.compose(new V3(x,terrainH(x,z),z),q,new V3(s,s*(0.8+R()*0.5),s)); im.setMatrixAt(k,m); c.setHex(pick([0xa8a45c,0xbab06a,0x8e9450,0xc8b878,0x9aa058,0xd2c08a])); im.setColorAt(k,c); k++; }
+  im.count=k; im.receiveShadow=true; scene.add(im); SKY.grassIM=im;
+  // sunflowers along roads, fences and the edge of town
+  const stem=new THREE.CylinderGeometry(0.018,0.025,1,5); stem.translate(0,0.5,0); const head=new THREE.CylinderGeometry(0.13,0.13,0.03,12); head.rotateX(PI/2-0.3); const disk=new THREE.CylinderGeometry(0.06,0.06,0.035,10); disk.rotateX(PI/2-0.3);
+  const SF=360, ims=new THREE.InstancedMesh(stem,lam(0x5a6a2a),SF), imh=new THREE.InstancedMesh(head,lam(0xe8b820,null,0.5,{roughness:0.8}),SF), imd=new THREE.InstancedMesh(disk,lam(0x4a2a12),SF); let n=0; tries=0;
+  while(n<SF && tries<9000){ tries++; let x,z; const t=R(); if(t<0.35){ const u=R(); x=lerp(-112,-145,u)+(R()-0.5)*14; z=lerp(6,108,u)+(R()-0.5)*6; } else if(t<0.7){ x=-120+R()*240; z=(R()<0.5?1:-1)*(19+R()*14); } else { const a=R()*PI*2, r=140+R()*120; x=-40+Math.cos(a)*r; z=Math.sin(a)*r; } if(bad(x,z)) continue; const hgt=1.2+R()*1.0, y=terrainH(x,z); const ry=-PI/2+(R()-0.5)*0.6;
+    m.compose(new V3(x,y,z),q.setFromEuler(new THREE.Euler(0,0,0)),new V3(1,hgt,1)); ims.setMatrixAt(n,m); q.setFromEuler(new THREE.Euler(0,ry,0)); m.compose(new V3(x,y+hgt,z),q,new V3(1,1,1)); imh.setMatrixAt(n,m); m.compose(new V3(x+Math.sin(ry)*0.02,y+hgt,z+Math.cos(ry)*0.02),q,new V3(1,1,1)); imd.setMatrixAt(n,m); n++; }
+  for(const i2 of [ims,imh,imd]){ i2.count=n; i2.castShadow=true; scene.add(i2); }
+  // low rolling hills on the horizon
+  const rg=new THREE.RingGeometry(950,1700,160,6); rg.rotateX(-PI/2); const p=rg.attributes.position; const cc=[]; for(let i=0;i<p.count;i++){ const x=p.getX(i), z=p.getZ(i); const r=Math.hypot(x,z), a=Math.atan2(z,x); const k2=clamp((r-950)/300,0,1); const hgt=k2*(18+Math.sin(a*7)*10+Math.sin(a*17+1)*6+Math.sin(a*3+2)*14); p.setY(i,Math.max(0,hgt)); const col=new THREE.Color(0x9a9a62).lerp(new THREE.Color(0x7a8a68),k2); cc.push(col.r,col.g,col.b); }
+  rg.setAttribute('color',new THREE.Float32BufferAttribute(cc,3)); rg.computeVertexNormals(); const hm=new THREE.Mesh(rg,new THREE.MeshLambertMaterial({vertexColors:true})); hm.position.set(-40,-0.2,0); scene.add(hm); SKY.horizon=[hm];
+  const pr=new THREE.Mesh(new THREE.RingGeometry(890,1000,96,1),new THREE.MeshLambertMaterial({color:0x9c9a5a})); pr.rotation.x=-PI/2; pr.position.set(-40,-0.05,0); scene.add(pr); SKY.horizon.push(pr);
+}
+const POSTERS=[ ["NOTICE","All persons are forbidden to carry firearms within the town limits. By order of the Council."], ["GRAND BALL","At the Longhorn, Saturday evening. Music by Prof. Albright. Ladies free."], ["AUCTION","Forty Texas ponies at Beck's Livery, Saturday at ten o'clock."], ["$500 REWARD","For Jack Breen, horse thief and robber. Apply to H. Doyle, Marshal."],
+  ["KANSAS PACIFIC","Through cars to Denver. Railroad lands at $2 to $6 per acre."], ["STRAYED","One bay mare branded H on left hip. Liberal reward. H. Doyle."], ["TEMPERANCE","Lecture at First Union Church, Wednesday evening. All welcome."], ["NOTICE TO DROVERS","Texas cattle must be held west of the quarantine line. By order of the State."] ];
+const posterTex=(t,b)=>ctex(256,360,(g,w,h)=>{ g.fillStyle='#e9dfc4'; g.fillRect(0,0,w,h); const gr=g.createRadialGradient(w/2,h/2,40,w/2,h/2,240); gr.addColorStop(0,'rgba(0,0,0,0)'); gr.addColorStop(1,'rgba(90,60,20,.35)'); g.fillStyle=gr; g.fillRect(0,0,w,h); g.fillStyle='#1e140a'; g.textAlign='center'; let fs=46; g.font=`${fs}px Rye, Georgia`; while(g.measureText(t).width>w-24&&fs>14){ fs-=2; g.font=`${fs}px Rye, Georgia`; } g.fillText(t,w/2,70); g.fillRect(24,90,w-48,3); g.font='22px "IM Fell English", Georgia'; const words=b.split(' '); let line='', y=130; for(const wd of words){ const tt=line?line+' '+wd:wd; if(g.measureText(tt).width>w-34){ g.fillText(line,w/2,y); y+=28; line=wd; } else line=tt; } g.fillText(line,w/2,y); speckle(g,w,h,900,['rgba(0,0,0,.08)','rgba(120,80,30,.1)'],1,4); g.fillStyle='rgba(60,60,60,.8)'; for(const [x,y2] of [[10,10],[w-12,10],[10,h-12],[w-12,h-12]]) g.fillRect(x,y2,3,3); });
+function buildStreetDetail(){
+  FR=new THREE.Matrix4();
+  // wagon ruts and wear down Main Street
+  { const rm=new THREE.MeshBasicMaterial({color:0x3a2c1c,transparent:true,opacity:0.12,depthWrite:false}); for(const z0 of [-4.2,-2.6,2.2,3.8]){ let z=z0; for(let x=-120;x<120;x+=12){ const nz=z0+(R()-0.5)*0.35; boxC(12.4,0.01,0.3+R()*0.12,x+6,0.016,(z+nz)/2,rm,0,Math.atan2(nz-z,12)); z=nz; } } }
+  // horse apples
+  const dung=lam(0x4a3420,null,0.5,{roughness:0.7}); for(let i=0;i<70;i++){ const x=-118+R()*236, z=(R()-0.5)*20; if(Math.hypot(x+28,z)<3) continue; for(let k=0;k<3+(R()*3|0);k++) sph(0.07+R()*0.04,x+(R()-0.5)*0.25,0.03,z+(R()-0.5)*0.25,dung,6,1,0.55,1); }
+  // straw and litter
+  for(let i=0;i<90;i++){ const x=-120+R()*240, z=(R()-0.5)*22; boxC(0.2+R()*0.3,0.008,0.02,x,0.02,z,M.hay,0,R()*6,0); }
+  // rain barrels and stovepipes behind the street
+  for(const b of BUILDINGS){ if(b.side!=='N'&&b.side!=='S') continue; FR=b.M.clone(); if(R()<0.7){ push(b.w/2+0.45,b.d-0.7); barrel(0,0,M.weather2,false); cyl(0.26,0.01,0,0.78,0,M.water,12); pop(); } }
+  FR=new THREE.Matrix4();
+  // posters on the fronts
+  const PP=[['bullshead',6.45,1.55,0],['bullshead',-6.45,1.55,1],['longhorn',8.4,1.6,1],['marshal',4.45,1.5,3],['marshal',-4.45,1.55,5],['merc',6.45,1.6,4],['hotel',7.45,1.6,0],['depot',-3.6,1.55,4],['bank',4.7,1.55,3],['landoff',3.55,1.55,7],['church',4.3,1.5,6],['chophouse',4.62,1.55,2],['saddlery',-4.05,1.5,7],['drug',-4.62,1.55,5]];
+  for(const [id,x,y,k] of PP){ const P=PLACES[id]; if(!P) continue; FR=P.b.M.clone(); const sw=Math.abs(x)>4.5?0.5:0.4; texPanel(posterTex(POSTERS[k][0],POSTERS[k][1]),sw,sw*1.4,x,y+(P.b.walk===false?0:0),-0.03,PI); }
+  FR=new THREE.Matrix4();
+  flush(scene);
+}
+function updateSay(dt){ if(!SAY) return; SAY.t-=dt; const el=$('say'); if(SAY.t<=0||SAY.n.hidden){ el.style.display='none'; SAY=null; return; } const n=SAY.n; const v=new V3(n.g.position.x,n.g.position.y+n.f.s*2.05+0.25,n.g.position.z).project(camera); if(v.z<1){ el.style.left=((v.x+1)/2*innerWidth)+'px'; el.style.top=((1-v.y)/2*innerHeight)+'px'; el.style.display='block'; } else el.style.display='none'; }

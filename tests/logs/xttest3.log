@@ -1,0 +1,27 @@
+voss Hire a horse for the ride to Denver, $8.00|Hire a horse for the ride to Fort Laramie, $7.00
+ok: She knows the road. Turn her in at the livery in Denver; we settle up 
+chose Push hard, six or seven miles 
+mile 10.0 h 9.5 The Front Range road, at the Colorado line · 100 miles to Denver
+mile 28.0 h 12.3 The Front Range road, at the head of Box Elder Creek · 82 miles to Denver
+mile 45.0 h 14.9 The Front Range road, at LaPorte, on the Cache la Poudre · 65 miles to Denver
+mile 49.0 h 15.5 The Front Range road, at Fort Collins · 61 miles to Denver
+mile 64.0 h 17.9 The Front Range road, at the Big Thompson · 46 miles to Denver
+mile 71.5 h 19.0 The Front Range road, past the Big Thompson · 39 miles to Denver
+panel: Nightfall on the Front Range road chose Camp beside the road
+panel: The day's ride chose An easy pace, four or five mil
+mile 79.0 h 7.7 The Front Range road, at the St. Vrain · 31 miles to Denver
+mile 89.0 h 9.9 The Front Range road, at Boulder Creek · 21 miles to Denver
+mile 98.0 h 11.9 The Front Range road, past Boulder Creek · 12 miles to Denver
+panel: Rattlesnake chose Grab leather and ride it out
+mile 110.0 h 14.6 Blake Street, Denver
+end denver Blake Street, Denver @188,-14329
+ok: Half past seven in the morning or three in the afternoon, from this pl
+cc usable true
+after cc golden The Colorado Central track, Golden @70,-52148 h 8.501666666666665
+ok: Ten in the morning or five in the afternoon. An hour to Denver.
+gn board true
+back denver Denver Pacific depot, Denver @4,-13986 11.001666666666665
+ok: She's tied in front of the livery. Smoky. She'll carry you to Texas an
+horse own 6
+hostler Buy a feed bag of oats, $0.21|Ride Smoky to Bluestem (57 miles)|Hire a horse for the ride to Bluestem, $4.00
+ERRS 

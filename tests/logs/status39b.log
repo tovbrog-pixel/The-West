@@ -1,0 +1,6 @@
+introtest exit 0
+hstest exit 1
+err exit 0
+xttest exit 0
+xttest3 exit 0
+gdtest exit 0

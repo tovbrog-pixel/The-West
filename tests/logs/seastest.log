@@ -1,0 +1,189 @@
+panel open true flex
+territories Kansas | Missouri | Colorado Territory | Wyoming Territory
+towns Bluestem and Fort Larkin  (52) | Hays City and the Saline  (19) | Land lots and the homestead claim  (5) | Abilene  (18) | Kansas City  (19) | Missouri River landings (aboard, docked)  (11) | Aboard the steamboat (docked at Kansas City)  (6) | St. Louis  (1) | Denver  (28) | Golden  (12) | Central City and the mines  (17) | Cheyenne and Camp Carlin  (20) | Fort Laramie  (3)
+buttons 211
+search bank -> Cattlemen's BankBuilding / Hunters' range campOn the sout / Cheyenne hunting campEight lod / Union Savings BankMain Street, / C. A. Cook & Co., BankersBlake / First National BankHolladay St / The coal bankEast of town, acr / Gilpin County BankEureka Stree / Stebbins, Post & Co., BankersS
+closed by combo true
+cheat visits bad 0
+HB frames 5 min 390 joe undefined
+joe at post ccamp act false dist 31.1
+HB frames 11 min 600 joe undefined
+ok: A dollar for the day. I'll tell them what you say and you what they sa
+HB frames 17 min 600 joe true
+HB frames 25 min 601 joe true
+HB frames 34 min 601 joe true
+    walk 20 joe d 3.6 fol true
+HB frames 41 min 601 joe true
+HB frames 49 min 601 joe true
+    walk 40 joe d 5.0 fol true
+HB frames 57 min 602 joe true
+HB frames 65 min 602 joe true
+HB frames 74 min 602 joe true
+HB frames 81 min 602 joe true
+HB frames 89 min 603 joe true
+HB frames 95 min 603 joe true
+    walk 20 joe d 5.3 fol true
+HB frames 102 min 603 joe true
+HB frames 107 min 603 joe true
+HB frames 114 min 604 joe true
+    walk 40 joe d 7.9 fol true
+HB frames 120 min 604 joe true
+HB frames 127 min 604 joe true
+HB frames 133 min 604 joe true
+    walk 60 joe d 10.4 fol true
+HB frames 140 min 604 joe true
+HB frames 147 min 605 joe true
+HB frames 152 min 605 joe true
+HB frames 160 min 605 joe true
+HB frames 167 min 605 joe true
+HB frames 172 min 605 joe true
+HB frames 178 min 606 joe true
+HB frames 184 min 606 joe true
+    walk 20 joe d 12.4 fol true
+HB frames 191 min 606 joe true
+HB frames 198 min 606 joe true
+HB frames 205 min 607 joe true
+    walk 40 joe d 21.4 fol true
+HB frames 211 min 607 joe true
+HB frames 216 min 607 joe true
+HB frames 222 min 607 joe true
+    walk 60 joe d 27.5 fol true
+HB frames 229 min 607 joe true
+HB frames 236 min 608 joe true
+HB frames 242 min 608 joe true
+HB frames 248 min 608 joe true
+HB frames 253 min 608 joe true
+HB frames 260 min 608 joe true
+joe following true dist after walks 2.2, 3.4, 7.7 visible true
+HB frames 266 min 609 joe true
+HB frames 274 min 609 joe true
+HB frames 279 min 609 joe true
+HB frames 287 min 609 joe true
+HB frames 293 min 609 joe true
+HB frames 300 min 610 joe true
+HB frames 306 min 610 joe true
+HB frames 313 min 610 joe true
+talking to Walks Last: joe dist 11.7 joe facing walks within 0.12 rad, anim stand | text "Haaahe." Joe Rondeau translates: Walks says to sit, if you 
+HB frames 318 min 610 joe false
+HB frames 322 min 610 joe false
+left camp: following false state act tPlace ccamp path 0
+HB frames 326 min 630 joe false
+HB frames 330 min 630 joe true
+HB frames 334 min 630 joe true
+back in camp: following true
+HB frames 338 min 1152 joe false
+HB frames 343 min 1152 joe false
+after 19:00: following false hidden/state true act hroad
+HB frames 347 min 1152 joe false
+HB frames 350 min 612 joe false
+HB frames 354 min 612 joe false
+HB frames 357 min 612 joe false
+near 29 errands started 9 Doyle:- Turley:crate Lane:crate Greenbaum:crate Coombs:crate Kessler:crate Calloway:crate Hollis:crate Pratt:-
+HB frames 362 min 612 joe false
+HB frames 365 min 612 joe false
+HB frames 368 min 613 joe false
+HB frames 373 min 613 joe false
+HB frames 377 min 613 joe false
+HB frames 381 min 613 joe false
+HB frames 384 min 613 joe false
+HB frames 387 min 613 joe false
+HB frames 391 min 613 joe false
+HB frames 395 min 613 joe false
+HB frames 399 min 614 joe false
+HB frames 404 min 614 joe false
+HB frames 407 min 614 joe false
+HB frames 411 min 614 joe false
+HB frames 415 min 614 joe false
+HB frames 418 min 614 joe false
+HB frames 422 min 614 joe false
+HB frames 426 min 615 joe false
+HB frames 429 min 615 joe false
+HB frames 434 min 615 joe false
+HB frames 436 min 615 joe false
+HB frames 440 min 615 joe false
+HB frames 445 min 615 joe false
+HB frames 448 min 615 joe false
+HB frames 451 min 615 joe false
+HB frames 456 min 616 joe false
+HB frames 459 min 616 joe false
+HB frames 464 min 616 joe false
+HB frames 468 min 616 joe false
+HB frames 471 min 616 joe false
+HB frames 474 min 616 joe false
+HB frames 477 min 616 joe false
+HB frames 482 min 616 joe false
+HB frames 486 min 617 joe false
+HB frames 488 min 617 joe false
+HB frames 492 min 617 joe false
+HB frames 496 min 617 joe false
+HB frames 500 min 617 joe false
+HB frames 504 min 617 joe false
+errands finished 7 of 9 max distance from post after 3.42
+gestures now 1 chin
+HB frames 508 min 617 joe false
+HB frames 510 min 617 joe false
+zoom 1.00 centre 340 265
+after drag centre 340 265
+max zoom 1.00
+dblclick reset 1
+HB frames 514 min 617 joe false
+   Sep 8 | sunrise 6.21 sunset 18.79 noonEl 1.05 | leaves full 1.00 #7f8a45 | range snow 0.15 | trail true calloway sched 12 | robe price x 
+   Oct 8 | sunrise 6.86 sunset 18.14 noonEl 0.83 | leaves full 0.95 #c4a739 | range snow 0.33 | trail true calloway sched 12 | robe price x 
+   Nov 11 | sunrise 7.51 sunset 17.49 noonEl 0.62 | leaves sparse 0.21 #85683f | range snow 0.64 | trail false calloway sched 1 | robe price x 
+   Jan 15 | sunrise 7.74 sunset 17.26 noonEl 0.55 | leaves twig 0.00 #6a5e50 | range snow 0.95 | trail false calloway sched 1 | robe price x 
+   Apr 25 | sunrise 5.80 sunset 19.20 noonEl 1.18 | leaves sparse 0.48 #95b057 | range snow 0.82 | trail false calloway sched 1 | robe price x 
+   May 28 | sunrise 5.28 sunset 19.72 noonEl 1.34 | leaves full 1.00 #7d9846 | range snow 0.57 | trail true calloway sched 12 | robe price x 
+   Jul 10 | sunrise 5.20 sunset 19.80 noonEl 1.36 | leaves full 1.00 #708a40 | range snow 0.25 | trail true calloway sched 12 | robe price x 
+   Sep 8 1871 | sunrise 6.21 sunset 18.79 noonEl 1.05 | leaves full 1.00 #878f44 | range snow 0.17 | trail true calloway sched 12 | robe price x 
+Nov 11: camp2 objs visible 0 of 1 | cole hidden true
+HB frames 518 min 377898 joe false
+HB frames 520 min 377898 joe false
+May 28: camp2 objs visible 1 | cole hidden false state act
+Nov 7: leaveDay 264
+gone, goneYr 1870
+Sep 4 1871: gone false robes 10 stage none
+window errors 0 
+panel open true flex
+territories Kansas | Missouri | Colorado Territory | Wyoming Territory
+towns Bluestem and Fort Larkin  (52) | Hays City and the Saline  (19) | Land lots and the homestead claim  (5) | Abilene  (18) | Kansas City  (19) | Missouri River landings (aboard, docked)  (11) | Aboard the steamboat (docked at Kansas City)  (6) | St. Louis  (1) | Denver  (28) | Golden  (12) | Central City and the mines  (17) | Cheyenne and Camp Carlin  (20) | Fort Laramie  (3)
+buttons 211
+search bank -> Cattlemen's BankBuilding / Hunters' range campOn the sout / Cheyenne hunting campEight lod / Union Savings BankMain Street, / C. A. Cook & Co., BankersBlake / First National BankHolladay St / The coal bankEast of town, acr / Gilpin County BankEureka Stree / Stebbins, Post & Co., BankersS
+closed by combo true
+cheat visits bad 0
+joe at post ccamp act false dist 31.1
+ok: A dollar for the day. I'll tell them what you say and you what they sa
+    walk 20 joe d 3.6 fol true
+    walk 40 joe d 5.0 fol true
+    walk 20 joe d 5.3 fol true
+    walk 40 joe d 7.9 fol true
+    walk 60 joe d 10.4 fol true
+    walk 20 joe d 12.4 fol true
+    walk 40 joe d 21.4 fol true
+    walk 60 joe d 27.5 fol true
+joe following true dist after walks 2.2, 3.4, 7.7 visible true
+talking to Walks Last: joe dist 11.7 joe facing walks within 0.12 rad, anim stand | text "Haaahe." Joe Rondeau translates: Walks says to sit, if you 
+left camp: following false state act tPlace ccamp path 0
+back in camp: following true
+after 19:00: following false hidden/state true act hroad
+near 29 errands started 9 Doyle:- Turley:crate Lane:crate Greenbaum:crate Coombs:crate Kessler:crate Calloway:crate Hollis:crate Pratt:-
+errands finished 7 of 9 max distance from post after 3.42
+gestures now 1 chin
+zoom 1.00 centre 340 265
+after drag centre 340 265
+max zoom 1.00
+dblclick reset 1
+   Sep 8 | sunrise 6.21 sunset 18.79 noonEl 1.05 | leaves full 1.00 #7f8a45 | range snow 0.15 | trail true calloway sched 12 | robe price x 
+   Oct 8 | sunrise 6.86 sunset 18.14 noonEl 0.83 | leaves full 0.95 #c4a739 | range snow 0.33 | trail true calloway sched 12 | robe price x 
+   Nov 11 | sunrise 7.51 sunset 17.49 noonEl 0.62 | leaves sparse 0.21 #85683f | range snow 0.64 | trail false calloway sched 1 | robe price x 
+   Jan 15 | sunrise 7.74 sunset 17.26 noonEl 0.55 | leaves twig 0.00 #6a5e50 | range snow 0.95 | trail false calloway sched 1 | robe price x 
+   Apr 25 | sunrise 5.80 sunset 19.20 noonEl 1.18 | leaves sparse 0.48 #95b057 | range snow 0.82 | trail false calloway sched 1 | robe price x 
+   May 28 | sunrise 5.28 sunset 19.72 noonEl 1.34 | leaves full 1.00 #7d9846 | range snow 0.57 | trail true calloway sched 12 | robe price x 
+   Jul 10 | sunrise 5.20 sunset 19.80 noonEl 1.36 | leaves full 1.00 #708a40 | range snow 0.25 | trail true calloway sched 12 | robe price x 
+   Sep 8 1871 | sunrise 6.21 sunset 18.79 noonEl 1.05 | leaves full 1.00 #878f44 | range snow 0.17 | trail true calloway sched 12 | robe price x 
+Nov 11: camp2 objs visible 0 of 1 | cole hidden true
+May 28: camp2 objs visible 1 | cole hidden false state act
+Nov 7: leaveDay 264
+gone, goneYr 1870
+Sep 4 1871: gone false robes 10 stage none
+window errors 0 
+ERRORS 0

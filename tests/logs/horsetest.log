@@ -1,0 +1,48 @@
+beck at livery buttons ["Rent a saddle horse for the day, $1","Buy a feed bag of oats, $0.15","Hire a horse for the ride to Abilene, $4.00","Any work for me?"]
+rent: ok own rent paid 100 horse at -93.4 9.6
+use label near horse:  "Untie and mount Kate"
+mounted true
+pace 0 speed m/s 1.45
+pace 1 speed m/s 3.25
+pace 2 speed m/s 5.93
+pace 3 speed m/s 9.31
+run to blown seconds 63 blown true lame false
+blown speed 2.03
+at trough use: Water Kate
+stamina 0.02 -> 0.37
+try to ride into Greenbaum store: z 15.1 (front wall at 15) mounted true
+fine after gallop 200
+doyle buttons ["Pay the fine for fast riding, $2.00","Refuse to pay"]
+buttons when broke ["Refuse to pay"]
+pay fine: ok paid 200 fine now 0
+refuse: ok
+time after jail 6.50 day+ 1 boarded true impound true fine 0
+beck buttons now ["Return Kate","Bring out Kate, impound fee 50¢","Buy a feed bag of oats, $0.14","Hire a horse for the ride to Abilene, $4.00","Any work for me?"]
+bring out: ok fee 50 boarded false
+dismount at rail: tied true at -41.5 10.1
+dismount in street: tied false
+overnight untied: moved 69.0 m, stamina 0.45 overdue days 2
+untied while the gang is stealing horses: stolen true after 1 night(s); now at -62 -245
+beck buttons stolen ["Tell Harlan his horse was stolen","Buy a feed bag of oats, $0.14","Hire a horse for the ride to Abilene, $4.00","Any work for me?"]
+report: ok debt 4000
+recover at hideout: stolen false debt 0
+return late: ok paid 100 own  debt 0
+buy: ok paid 4000 own own Buck
+board: ok boarded true
+after night boarded stam 1
+bring out: ok boarded false
+mulroney buttons ["Ticket to Ellsworth, $1.70","Ticket to Hays City, $3.60","Ticket to Denver, $27.60","Ticket to Salina, $1.95","Ticket to Abilene, $3.40","Ticket to Kansas City, $13.20","Any work for me?","Ship Buck in the stock car, $2"]
+ship: ok ship hays
+unload option: ["Unload Buck from the stock car"]
+boarded train true
+arrive hays: horse ship  at -124 3012 tied true
+tully buttons ["Board Buck tonight, 25¢","Sell Buck, $25.00","Buy a feed bag of oats, $0.25"]
+sell: ok got 2500 own 
+rent from tully: ok own rent hays
+rode to bluestem: hours 10.0 stam 0.25 horse z 1 mounted true
+beck with tully horse ["Leave Kate here to go home on the cars, $2","Board Kate tonight, 25¢","Buy a feed bag of oats, $0.14","Ride Kate to Abilene (57 miles)","Hire a horse for the ride to Abilene, $4.00","Any work for me?"]
+leave with beck: ok own 
+rent: ok
+gunshot while running: thrown true
+save/load horse rent true
+ERR 

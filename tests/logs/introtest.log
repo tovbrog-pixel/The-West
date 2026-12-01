@@ -1,0 +1,39 @@
+ok   the intro screen is up at the start
+ok   the clock stands still while it is up
+ok   title, byline and the date
+ok   keyboard, mouse and controller controls listed
+ok   a getting-started recommendation with the purse and the hotel
+ok   the click-anywhere notice
+shot intro_screen
+ok   a key press closes the intro and the clock runs again at 20x
+ok   the key that closed the intro did not also open the map
+ok   a click anywhere closes it
+ok   the intro text is built from the current state
+tabs ["Town","Country","Bluestem to Hays","The West"] on Town
+ok   four tabs in Kansas: Town, Country, Bluestem to Hays, The West
+ok   the current view is marked
+ok   the old cycling button is hidden
+ok   the row sits across the top of the map screen
+shot map_tabs_town
+ok   clicking The West shows the West sheet and marks it
+shot map_tabs_west
+ok   Bluestem to Hays
+line places 23 heads Bluestem | Hays City
+ok   Bluestem to Hays lists both towns under their headings
+shot map_places_bluestem_to_hays
+ok   a place in the other town centers the sheet and keeps the map open
+west places Kansas City | Abilene | Bluestem (you are here) | Hays City | Fort Wallace | Kit Carson | Denver | Golden | Central City | Cheyenne and Camp Carlin | Chugwater | Fort Laramie
+ok   The West lists the sheet's places with Bluestem marked as here
+ok   picking Denver centers the West sheet on it at 4x: {"s":4,"cx":132,"cy":327}
+shot map_places_west_denver
+ok   a wheel-button click near Denver on the West sheet sets you down in Denver and closes the map
+ok   a click on Bluestem brings you back to Main Street
+middle click at 50 26 player at 50 26
+ok   a wheel-button click on the town sheet sets you down at that point and closes the map
+ok   a wheel-button drag scrolls the sheet and leaves the player where he was
+abilene tabs ["Close in","The town","The West"] on The town
+ok   Abilene: Close in, The town, The West, with the town marked
+ok   Close in zooms the town
+shot map_tabs_abilene
+ok   the tab buttons are among the panel's buttons the D-pad walks
+ALL OK errors: 0

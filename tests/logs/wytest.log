@@ -1,0 +1,46 @@
+year 1870 fall 0 winter 4 spring 0 sev 0.9 dry 1 
+year 1871 fall -8 winter -12 spring 8 sev 1.4 dry 0.8 forced 1871-11-22
+year 1872 fall 4 winter 8 spring -12 sev 0.6 dry 1.3 forced 1873-4-13
+year 1873 fall 0 winter 2 spring -2 sev 0.8 dry 1.35 
+year 1874 fall -4 winter -2 spring -6 sev 0.78 dry 1.07 
+year 1875 fall 1 winter -4 spring 0 sev 0.91 dry 0.96 
+year 1876 fall 1 winter 0 spring 1 sev 0.88 dry 1.04 
+year 1877 fall -2 winter 2 spring 3 sev 0.95 dry 1.06 
+ok    1871 hard and early
+ok    1872 open, early spring 1873
+ok    the drawn years differ
+ok    drawn years inside their ranges
+ok    the same year draws the same
+fall 1870 : frost Oct 1 gold Oct 10 trail ends Oct 22 storm season Nov 18 ice Dec 9 | spring 1871 : ice out Mar 1 green Apr 27
+fall 1871 : frost Sep 24 gold Oct 2 trail ends Oct 12 storm season Nov 5 ice Nov 24 | spring 1872 : ice out Mar 8 green May 4
+fall 1872 : frost Oct 5 gold Oct 13 trail ends Oct 26 storm season Nov 22 ice Dec 13 | spring 1873 : ice out Feb 22 green Apr 15
+fall 1873 : frost Oct 1 gold Oct 10 trail ends Oct 22 storm season Nov 16 ice Dec 7 | spring 1874 : ice out Feb 27 green Apr 25
+fall 1874 : frost Sep 27 gold Oct 6 trail ends Oct 17 storm season Nov 12 ice Dec 3 | spring 1875 : ice out Feb 24 green Apr 21
+fall 1875 : frost Oct 2 gold Oct 10 trail ends Oct 21 storm season Nov 13 ice Dec 2 | spring 1876 : ice out Feb 29 green Apr 26
+ok    1871 frost and ice come early
+ok    spring 1873 ice out far earlier than spring 1872
+ok    every year has every date
+Dec 21 half-day hours 4.630 4.630 4.630
+ok    sunrise and sunset ignore the shift
+ok    June 25 reads June 25 in every year 625 625
+winter 1870-1871 storms 12 deepest cover 1 days with snow 100 
+winter 1871-1872 storms 23 deepest cover 1 days with snow 138 forced storm Nov 22
+winter 1872-1873 storms 9 deepest cover 0.5 days with snow 46 forced storm Apr 13
+winter 1873-1874 storms 11 deepest cover 0.63 days with snow 84 
+winter 1874-1875 storms 12 deepest cover 0.96 days with snow 96 
+winter 1875-1876 storms 14 deepest cover 1 days with snow 111 
+ok    the hard winter has more storms and more snow days than the open one
+ok    the storm of November 22, 1871 comes on its day
+ok    the Easter storm of 1873 comes on its day, outside the season
+ok    April 13, 1873 is outside the storm season
+fall 1871 paper: FROST. The first white frost of the season lay on the grass this morning, a week before its usual time. The gardens are done and the cottonwoods will turn within the fortnight. || Texas cattle by the 
+ok    1871 frost reported early
+winter 1872-73 paper: The ice went out of the creek yesterday with a sound like a train, ten days before its usual time. Teams are asked to keep to the bridge until the banks firm up. || Snow. A storm out of the northwest 
+ok    1872-73 called an open winter
+ok    the ice-out notice ran
+ok    1871-72 called the hard winter
+Nov 25 river open: 1871 false 1872 true
+ok    the Missouri closes early in 1871 and late in 1872
+ok    shift unchanged across save and load -2.63
+FAILS 0
+ERRS 0 

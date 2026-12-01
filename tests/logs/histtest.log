@@ -1,0 +1,68 @@
+trade level by year {"1870":1,"1871":1.1,"1872":1.3,"1873":1.35,"1874":0.7,"1875":0.5,"1876":0,"1877":0,"1878":0}
+ok    the trade peaks in 1873 and thins after
+ok    June 1872 is trail season
+ok    June 1878: no trail season, the trade is gone
+herds arriving in June: 1872 8 1875 6 1878 0
+ok    more herds in 1872 than 1875, none in 1878
+ok    September 15, 1873: no panic yet
+ok    September 19: the rumor window
+Thornbury at bank act | bank buttons on the 19th: Deposit $5.00 | Deposit all but $5 | Ask for your money at par | Draw your whole balance now, at ninety cents on the dollar
+ok    the ninety-cent offer appears and par withdrawals do not
+ok    September 22: the bank suspends until November 3
+beef before 2225 in the panic 1350
+ok    beef falls in the panic
+ok    herds on the creek in October 1873 wait unsold past November 3
+ok    November 4: the bank pays again, the deposit whole
+ok    the Chronicle reports the bank resuming
+hide price Feb 10 by year 1871..1874 280 335 210 170
+ok    hides rise in 1872 and fall in 1873 and 1874
+buffalo alive on the Saline, July 1 by year {"1871":360,"1873":180,"1874":72,"1875":29,"1876":14} of 360
+ok    the Saline herd thins to a few animals by 1876
+ok    thinned animals are marked gone, never rotting hides
+ok    (camp state read)
+the band returns: 1871 true 1872 true 1873 false 1874 false
+ok    the Cheyenne come back in 1871 and 1872 and stay away from 1873
+ok    1874: the paper says why
+wire on Oct 10, 1871: ABILENE. Phil Coe died on Monday of the  / CHICAGO. The city is in ashes. A fire th / ABILENE. Marshal Hickok shot Phil Coe, a
+ok    Chicago and Coe on the wire in October 1871
+ok    July 1876: the Little Big Horn on the wire
+ok    the Chronicle carries the telegraph column and the volume for 1876
+ok    a jump to August 1877 does not flood the paper: 0 items
+ok    March 1871: Hickok not yet in Abilene
+ok    July 1871: Hickok at the office, Coe at his table
+ok    July 1871: Burkett still at the Abilene pens
+ok    December 20, 1871: Hickok discharged and gone
+ok    1872: Burkett and Lockwood gone from Abilene
+ok    June 1873: the seasonal switch does not bring Burkett back to Abilene
+ok    the Abilene Chronicle in 1872 says the trade has gone
+after arrive: at abilene
+ok    20:53: Coe and the marshal step into the street
+coe state pending panel true
+ok    21:01: the choice panel opens on Texas Street (or the shots are heard from indoors)
+ok    the player saw it
+ok    (fact filed)
+ok    October 6: Coe is gone from his table
+ok    the Abilene paper carries the shooting
+ok    December 1875: the petitions are out
+ok    Kohler offers the farmers' petition: Sign the farmers' petition
+ok    1876: the stockmen carry it when the player worked for them
+ok    1876 open: half a season of herds
+ok    1876: the farmers carry it when the player worked for them
+ok    1876 closed: no herds, no trail season
+ok    the Chronicle's trade column in a shut 1876
+ok    March 1877: the line moves west for good
+ok    July 20, 1874: the wheat stands
+ok    July 26, 1874: the grasshoppers took it
+ok    wheat sown in October 1875 yields 14 bushels (Turkey Red)
+ok    wheat sown in 1874 yields 10
+ok    January 1875: relief is on
+Marsh buttons: Give $5 to the relief committee
+ok    odd jobs in October 1874 carry the hard-times cut: 25,15,80,80,10,25,10,15,400
+ok    November 1872: the stage runs its old timetable
+ok    December 16, 1872: the cars to Black Hawk, Central by half past eleven
+ok    May 22, 1874: rubble on Main Street and smoke
+ok    May 26: the smoke is gone, the rubble stays
+ok    September 1874: Main Street rebuilt
+ok    the Register tells of the fire
+ok    the record survives a save and a load
+ALL OK errors: 0

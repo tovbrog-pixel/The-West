@@ -1,0 +1,25 @@
+const { chromium } = require('playwright'); const path=require('path');
+(async()=>{ const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}); const pg=await b.newPage({viewport:{width:320,height:200}}); await pg.addInitScript(()=>{ try{ localStorage.setItem('bluestem_gfx','fast'); localStorage.setItem('bluestem_nobody','1'); localStorage.removeItem('bluestem_save_v1'); }catch(e){} });
+ const errs=[]; pg.on('pageerror',e=>console.log('PAGEERR',e.message)); pg.on('crash',()=>console.log('PAGE CRASHED')); pg.on('pageerror',e=>{ console.log('PAGEERR',e.message,(e.stack||'').split('\n').slice(0,3).join(' | ')); },0); pg.on('pageerror',e=>errs.push('pageerror: '+e.message+' '+(e.stack||'').split('\n')[1])); pg.on('console',m=>{ if(m.type()==='info'&&m.text().startsWith('LOG ')) console.log(m.text().slice(4)); if(m.type()==='error'||(m.type()==='warning'&&/no place/.test(m.text()))) errs.push(m.text()); });
+ await pg.route('https://cdn.jsdelivr.net/npm/three@0.160.0/**',r=>{ const u=r.request().url().replace('https://cdn.jsdelivr.net/npm/three@0.160.0/',''); r.fulfill({path:path.join(__dirname,'node_modules/three',u),contentType:'application/javascript'}); });
+ await pg.route('https://fonts.googleapis.com/**',r=>r.fulfill({body:'',contentType:'text/css'}));
+ await pg.goto('file://'+path.join(__dirname,'index.html')); await pg.waitForFunction(()=>window.__ready===true,null,{timeout:200000});
+ const out=await pg.evaluate(async()=>{ const T=window.__town, D=T.dbg, J=D.journey, JO=J.JOURNEY, DEN=J.DEN, FARO=J.FARO, X=D.horse, P=T.player, G=D.goods, L=[]; const log=(...a)=>{ L.push(a.join(' ')); console.info('LOG '+a.join(' ')); }; const JZ=-14000;
+  const fr=async(k=3)=>{ for(let i=0;i<k;i++) await new Promise(r=>requestAnimationFrame(r)); }; const wait=ms=>new Promise(r=>setTimeout(r,ms));
+  const npc=id=>T.NPCS.find(n=>n.p.id===id); const day=()=>Math.floor(T.getMin()/1440);
+  const btns=n=>{ D.openTalk(n); const b=[...document.querySelectorAll('#tExtra button')].map(x=>x.textContent); D.closeTalk(); return b; };
+  const click=(n,re)=>{ D.openTalk(n); const bt=[...document.querySelectorAll('#tExtra button')].find(x=>re.test(x.textContent)); if(!bt){ D.closeTalk(); return 'NO BUTTON '+re; } bt.click(); const t=document.getElementById('tText')?.textContent||''; D.closeTalk(); return 'ok: '+t.slice(0,70); };
+  const choose=re=>{ const bt=[...document.querySelectorAll('#readBody [data-trip]')].find(x=>re.test(x.textContent)); if(!bt) return 'NO CHOICE '+re; bt.click(); return 'chose '+bt.textContent.slice(0,50); };
+  const use=re=>{ const u=D.USABLES.find(u=>re.test(typeof u.label==='string'?u.label:'')&&(!u.cond||u.cond())); if(!u) return 'NO USABLE '+re; u.fn(); return 'used '+u.label; };
+  const usable=re=>D.USABLES.some(u=>re.test(u.label||'')&&(!u.cond||u.cond()));
+  const C=D.camp, CT=D.cheat; CT.cheatShow(true); CT.cheatShow(false); const el=document.getElementById('cheat');
+  const go=async(re)=>{ CT.cheatShow(true); await fr(1); const b=[...el.querySelectorAll('#cheatL button')].find(x=>re.test(x.textContent)); b.click(); await fr(3); };
+  await go(/St. Louis levee/); log('stl',JO.at); await go(/Cheyenne hunting camp/); T.setTime(10); await fr(3);
+  const joe=npc('cjoe'); log('joe',joe.tPlace,joe.state,'dist',joe.g.position.distanceTo(P.pos).toFixed(1));
+  T.setPlayer(joe.g.position.x+1,joe.g.position.z,Math.PI/2); await fr(2); log(click(joe,/Hire Joe/));
+  for(let i=0;i<5;i++){ log('frame',i); await fr(1); log('  joe following',joe.following,'d',joe.g.position.distanceTo(P.pos).toFixed(2)); }
+  const walkTo=async(x,z,steps)=>{ const x0=P.pos.x, z0=P.pos.z; for(let i=1;i<=steps;i++){ const nx=x0+(x-x0)*i/steps, nz=z0+(z-z0)*i/steps; P.yaw=Math.atan2(-(x-x0),-(z-z0)); P.pos.x=nx; P.pos.z=nz; await fr(1); if(i%10===0) log('    walk',i,'joe d',joe.g.position.distanceTo(P.pos).toFixed(1)); } };
+  const CC=C.CC; await walkTo(CC.x+10,CC.z+6,40); await fr(20); log('A',joe.g.position.distanceTo(P.pos).toFixed(1));
+  await walkTo(CC.x-14,CC.z-4,60); await fr(30); log('B',joe.g.position.distanceTo(P.pos).toFixed(1));
+  return L; });
+ console.log(out.join('\n')); console.log('ERRORS',errs.length); errs.slice(0,8).forEach(e=>console.log('  ',e)); await b.close(); })();

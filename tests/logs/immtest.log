@@ -1,0 +1,39 @@
+fed: walk 2.10 run 5.20
+hungry: walk 1.85 run 4.58 HUD 
+HUD now Hungry
+starving: walk 1.58 run (no running) 1.58
+flynn at chophouse
+meal: ok: Steak, fried potatoes, biscuits and all the coffee you can h hunger 0
+uses ["Eat from your provisions"]
+ate provisions: hunger 0.10 sacks 0 meals left 7
+19h awake: tired HUD Tired vignette 0.57
+23h awake: walk 1.68 run 1.68 aim penalty 0.1
+dirty: room btn ["A room for the night, $1.50","A hot bath, 35¢"] greet Did you sleep with the buffalo?
+hot bath: ok: Joseph will carry up the water. Mind you don't flood the flo dirtB 0
+shirt: ok: Red flannel, two pockets, and it will outlast you. Throw the dirtC 0 room now 100
+duval bath: ok: The water is hot and the soap is French. Take your time. Hal dirtB 0
+breakfast: ok: Ham, eggs and coffee, and Mr. Bell's paper beside your plate paper 1 read open block
+sunrise shift day 0 0.01
+norther day 38: cold true HUD Bitter cold
+night out with no robe: hurt true
+with a robe: hurt false
+herds end at -1 camp goes south 1000000000
+day 58 camp leaveDay set false
+tags ["hunter"] drover line There's the hide man. How many today?
+dust particles alive 6
+night far from town: glow visible true
+lantern light 9
+letters waiting 1
+mail btn ["Ask for your mail (1 letter)"]
+mail: ok: One for you. read shows Your mailFrom the Kansas Pacific Land Department, by Amos PrattSir: The balance 
+letters tab From the Kansas Pacific Land Department, by Amos PrattSir: The balance
+diary tab Nothing written yet.
+sawyer at hcamp buttons ["Ride out to the range on the hide wagon, 25¢","Hire on as a skinner with Sawyer's outfit for six days, $1.50 a day"]
+wagon ride: ok: There's the hide man. How many today? paid 25 mins 130 at range camp true panel Out to the range with the hide wagonTwo hours behind a team 
+day1 Skinning for Sawyer's outfit, day 1 ok
+day2 Skinning for Sawyer's outfit, day 2 ok
+day4 Skinning for Sawyer's outfit, day 4 ok
+day6 Skinning for Sawyer's outfit, day 6 ok
+week: days 6 paid 800 ammo 9 dirt 1.00 summary Back in HaysSix days and a few hundred hides for Sawyer. You come back stiff, sunburned and filthy, with $8.00 in your p
+after load same true
+ERRORS 0

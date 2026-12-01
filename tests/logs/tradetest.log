@@ -1,0 +1,24 @@
+keane at bullshead hour 10.0
+turley greet before Morning. I don't believe we've met. The  turley job-cold 
+gift: ok: Well now. That is neighborly. Obliged to you. disc true turley cold true toast Ben Turley hears about your gift and does not like it. Expect a cool welcome there for a f
+keane whiskey before/after ["Buy a bottle of whiskey, $1.55"] ["Buy a bottle of whiskey, $1.40"]
+turley greet after Hm. I hear you've been generous elsewhere.
+hot givers today none
+deliver job true
+doyle buttons ["Turn over the parcel from Harlan Beck to the marshal"]
+turn over: ok: Stolen watches, by the look of them. I'll have a talk with Harlan Beck. You did  paid 100 giver cold true job s 3
+restored job hot true s 1
+deliver hot: ok: Good. Tell Harlan Beck I got it. paid 50 caught pending true
+next day fined 500 fact true
+letdown: giver job-cold true fact true
+debtor buttons ["Lean on Lucky until he pays"]
+lean, pays: ok: All right! All right. Here, every cent of it. You've made an enemy today, friend job s 2 debtor cold true
+giver handover btn ["Hand over the $3.00"]
+lean, fights: ok: He takes a swing and lands it. When you get up the money is still in his pocket. hurt true job s 4
+posse found (shot): s 2 hurt true horse lame false
+posse found (clean): s 2 hurt true lame false
+posse report: ok: In the breaks south of the creek bend? Good work. We will take the cavalry out a paid 500 revenge armed true
+foiled: reward true revenge armed by leak true
+collect: ok: The council voted five dollars for the man who warned us. Here it is, and my tha paid 500 revenge armed true toast Collecting it in public means the whole town knows who talked. So will the Breen
+next night in the street: purse 21800 -> 10900 hurt true
+ERRORS 0

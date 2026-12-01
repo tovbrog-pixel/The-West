@@ -1,0 +1,50 @@
+cap 80 weight 48.6
+visited true first true label Cheyenne camp · wind from the east, strong
+camp people here cwalks:ccamp cowl:ccamp cgrass:ccamp cbear:ccamp ccrane:ccamp cboy:ccamp cjoe:ccamp
+owl greet, no Joe: She looks up from her work and nods.
+owl who, no Joe: She touches her chest and says a name you cannot hold onto. Without Joe Rondeau you get no further.
+owl buttons, no Joe ["Show her 4 lb of coffee and the calico, and point at a robe","Trade a sack of flour and bacon for a robe","Give her 2 lb of coffee"]
+sign trade: ok: Owl Road Woman holds up four fingers, points at the coffee, and nods. Signs cost {"coffee":16,"calico":5,"robe":1,"prov":2,"tob":3}
+joe buttons ["Give Joe a plug of tobacco","Hire Joe to interpret for you today, $1"]
+hire: ok: A dollar for the day. I'll tell them what you say and you what they say. And I'l paid 100 interp true buttons after ["Give Joe a plug of tobacco"]
+owl who with Joe: Owl Road Woman. The robes are hers; she and her sisters scraped and tanned them. If you want a robe, you trade
+owl buttons with Joe ["Trade 3 lb of coffee and five yards of calico for a robe","Offer 2 lb of coffee for a robe, a hard bargain","Trade a sack of flour and bacon for a robe","Give her 2 lb of coffee"]
+hard bargain at trust 0: ok: Owl Road Woman pushes the coffee back at you and turns to her work. Joe says you {"trust":-1,"w":"none","known":false,"took":false,"gone":false,"leave":-1,"robes":10} {"coffee":16,"calico":5,"robe":1,"prov":2,"tob":3}
+three fair trades: trust -1 -> 0 {"coffee":7,"calico":2,"robe":4,"prov":2,"tob":3}
+provisions: ok: Owl Road Woman lifts the sack to feel its weight and calls to the children. A ro {"coffee":7,"calico":2,"robe":5,"prov":1,"tob":3}
+coffee gift: ok: Owl Road Woman takes the coffee and says something to her sister. They both laug {"trust":1,"w":"none","known":false,"took":false,"gone":false,"leave":-1,"robes":6} again offered false
+walks buttons ["Give Walks Last a plug of tobacco"]
+tobacco: ok: He cuts a pipeful, smokes, and passes the pipe to you. Joe says he will remember {"trust":2,"w":"none","known":false,"took":false,"gone":false,"leave":-1,"robes":6}
+hard bargain at trust>=1: ok: Owl Road Woman looks at you a long moment and takes the coffee. Joe says: she'll {"trust":1,"w":"none","known":false,"took":false,"gone":false,"leave":-1,"robes":5} {"coffee":3,"calico":2,"robe":6,"prov":1,"tob":2}
+bear buttons ["Trade 20 Sharps cartridges to Bear Feather for two robes"]
+cartridges: ok: Bear Feather counts the cartridges twice and grins. Two robes for twenty rounds; ammo 20 {"coffee":3,"calico":2,"robe":8,"prov":1,"tob":2} gunsale true
+day+1 whiskey stage selling rifle false toast A corporal from Fort Hays finds you. The army knows about the cartridges. They t
+pruitt at ccamp wagon visible true
+known before false
+known after approach true
+lieutenant at hstreet buttons ["Report the whiskey trader at the Cheyenne camp","Tell the lieutenant what you saw at the Cheyenne camp, $2"]
+report: ok: Garrity writes it down. "Varner. I'll have him in irons by tomorrow night, and t paid 1000 {"trust":3,"w":"reported","known":true,"took":false,"gone":false,"leave":3,"robes":5}
+A next morning not in a room: purse 29650 -> 14825 hurt true stage arrested
+A after 3 days {"trust":3,"w":"arrested","known":true,"took":false,"gone":true,"leave":0,"robes":11} walks hidden
+restored stage selling
+B walks buttons ["Give Walks Last a plug of tobacco","Warn Walks Last about Varner's whiskey"]
+warn: ok: Walks Last listens, then calls three of the older men. Joe says they will drive  {"trust":5,"w":"warned","known":true,"took":false,"gone":false,"leave":-2,"robes":5} armyCold true
+B night in a paid room: purse 28650 -> 28650 revengeDone false
+B five days on {"trust":5,"w":"drivenoff","known":true,"took":false,"gone":false,"leave":-8,"robes":12}
+B lieutenant buttons []
+C take money: ok: Varner counts it into your hand. "The Breen boys look after their friends. Nobod got 1000 {"trust":2,"w":"selling","known":true,"took":true,"gone":false,"leave":-2,"robes":5}
+C two days {"trust":2,"w":"selling","known":true,"took":true,"gone":false,"leave":-4,"robes":9}
+C trouble day {"trust":-1,"w":"trouble","known":true,"took":true,"gone":false,"leave":2,"robes":11}
+C later {"trust":-1,"w":"trouble","known":true,"took":true,"gone":true,"leave":0,"robes":12}
+D after 3 days {"trust":1,"w":"trouble","known":true,"took":false,"gone":false,"leave":2,"robes":11}
+scout, not found out: ok: Garrity notes the number of lodges and horses and where the young men ride. "Two paid 200 {"trust":2,"w":"selling","known":true,"took":false,"gone":false,"leave":-2,"robes":5} again false
+scout, found out: ok: Garrity notes the number of lodges and horses and where the young men ride. "Two {"trust":-1,"w":"selling","known":true,"took":false,"gone":false,"leave":-3,"robes":7} spy true
+owl will trade? []
+gunsale pending from day 0 rifle false
+meat: ok: He sends the women with pack horses. Joe says the camp will eat well tonight. Jo trust 2 -> 3 freight 50
+stand near camp: trust 3 -> 2
+trust 5 gift robe 1 gave true
+after load same true
+journal true
+map ok
+ERRORS 0

@@ -1,0 +1,9 @@
+introtest  exit 0
+gfxtest  exit 0
+rvtest  exit 0
+maptest  exit 0
+choicetest rest exit 0
+TARGETED_DONE
+loosetest  exit 0
+moneytest  exit 0
+histtest  exit 0

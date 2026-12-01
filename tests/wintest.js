@@ -1,0 +1,20 @@
+const { chromium } = require('playwright'); const path=require('path');
+(async()=>{ const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}); const pg=await b.newPage({viewport:{width:500,height:320}}); await pg.addInitScript(()=>{ try{ localStorage.setItem('bluestem_gfx','fast'); localStorage.setItem('bluestem_nobody','1'); localStorage.removeItem('bluestem_save_v1'); }catch(e){} });
+ const errs=[]; pg.on('pageerror',e=>errs.push('pageerror: '+e.message+' '+(e.stack||'').split('\n')[1])); pg.on('console',m=>{ if(m.type()==='error') errs.push(m.text()); });
+ await pg.route('https://cdn.jsdelivr.net/npm/three@0.160.0/**',r=>{ const u=r.request().url().replace('https://cdn.jsdelivr.net/npm/three@0.160.0/',''); r.fulfill({path:path.join(__dirname,'node_modules/three',u),contentType:'application/javascript'}); });
+ await pg.route('https://fonts.googleapis.com/**',r=>r.fulfill({body:'',contentType:'text/css'}));
+ await pg.goto('file://'+path.join(__dirname,'index.html')); await pg.waitForFunction(()=>window.__ready===true,null,{timeout:200000});
+ console.log(await pg.evaluate(async()=>{ const T=window.__town, D=T.dbg, J=D.journey, P=T.player, L=[]; const fr=async(k=2)=>{ for(let i=0;i<k;i++) await new Promise(r=>requestAnimationFrame(r)); };
+  const talkOpen=()=>document.getElementById('talk')&&getComputedStyle(document.getElementById('talk')).display!=='none';
+  const run=async(label,id,place,pubName,pubXZ,h)=>{ D.closeTalk(); document.getElementById('tText').textContent=''; document.getElementById('tExtra').innerHTML=''; T.setTime(h); await fr(2); const n=T.NPCS.find(q=>q.p.id===id); const s0=n.tSpot; let pub; if(pubXZ) pub={x:pubXZ[0],z:-14000+pubXZ[1]}; else pub=T.PLACES[place].spots[pubName]; T.setPlayer(pub.x,pub.z,0,pubXZ?0:undefined); P.yaw=Math.atan2(-(n.g.position.x-pub.x),-(n.g.position.z-pub.z)); await fr(2); const t1=document.getElementById('toast').textContent;
+    for(let k=0;k<6&&!talkOpen();k++){ for(let i=0;i<40;i++) T.simStep(0.1,1); await fr(2); }
+    const txt=document.getElementById('tText').textContent; const btns=[...document.querySelectorAll('#tExtra button')].map(x=>x.textContent); D.closeTalk();
+    L.push(label+': agent was at '+s0+' -> now '+n.tSpot+' | toast "'+t1.slice(0,60)+'" | talk opened '+(txt?'yes: '+txt.slice(0,50):'no')+' | buttons '+JSON.stringify(btns));
+    T.setPlayer(pub.x+6,pub.z,0,pubXZ?0:undefined); for(let k=0;k<4;k++){ for(let i=0;i<40;i++) T.simStep(0.1,1); await fr(1); } L.push('   after walking away he is at '+n.tSpot); };
+  T.setSpeed(0); D.horse.addMoney(5000);
+  await run('Bluestem 9:00','mulroney','depot','ticketF',null,9); await run('Bluestem 10.6 (platform)','mulroney','depot','ticketF',null,10.6);
+  await run('Hays 9:00','hpruitt','h_depot','ticketF',null,9);
+  T.setTime(15.5); J.startJourney('west'); const e=J.JOURNEY.stops[J.JOURNEY.stops.length-1]; D.hays.setGameMin(e.arr+40); T.NPCS.forEach(n=>n.snap()); await fr(3);
+  await run('Denver 11:00','jagent','jstation',null,[17.6,2],11);
+  return L.join('\n'); }));
+ console.log('ERRORS',errs.length,errs.slice(0,5).join('\n')); await b.close(); })();

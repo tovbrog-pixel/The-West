@@ -1,0 +1,9 @@
+Bluestem 9:00: agent was at telegraph -> now ticket | toast "Mr. Mulroney looks up, sets down his pen and comes to the wi" | talk opened yes: Help you? The westbound's at eleven and the eastbo | buttons ["Ticket to Ellsworth, $1.70","Ticket to Hays City, $3.60","Ticket to Denver, $27.60","Ticket to Salina, $1.95","Ticket to Abilene, $3.40","Ticket to Kansas City, $13.20","Any work for me?","Ask about the trains"]
+   after walking away he is at telegraph
+Bluestem 10.6 (platform): agent was at platform3 -> now platform3 | toast "Mr. Mulroney is out on the platform. He sells tickets there " | talk opened no | buttons []
+   after walking away he is at platform3
+Hays 9:00: agent was at ticket -> now ticket | toast "Mr. Mulroney is out on the platform. He sells tickets there " | talk opened yes: Afternoon. Going east or west? | buttons ["Ticket to Denver, $24.00","Ticket to Bluestem, $3.60","Ask about the trains"]
+   after walking away he is at ticket
+Denver 11:00: agent was at jdesk -> now jagent | toast "Mr. Fenwick looks up, sets down his pen and comes to the win" | talk opened yes: The window's open. Where to? | buttons ["Ticket to Hays City, $24.00","Ticket to Bluestem, $27.60","Ticket to Cheyenne, $10.60","Dinner at the depot lunch counter, 50¢","Write a letter to Walter Pruitt at Bluestem, 8¢","Wire Walter Pruitt at Bluestem, $1","Write a letter to Frank Mulroney at Bluestem, 8¢","Wire Frank Mulroney at Bluestem, $1","Ask about the railroad to Golden","Ask about the trains"]
+   after walking away he is at jdesk
+ERRORS 0 

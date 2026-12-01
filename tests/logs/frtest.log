@@ -1,0 +1,42 @@
+at cheyenne
+whitcomb: Ask about teamster work on the Fort Laramie road | Sign on as a teamster for Fort Laramie, $1.50 a day and found
+ok: You're hired. Camp Carlin by seven tomorrow: the wagon park by the cor
+signed true start day 3 today 2
+whitcomb at cstreet carlin_cwhitcomb -763
+start offered true
+on true at road phase travel leg0 label Hurd's wagons, northbound · camp tonight: Lodgepole Creek player -0.55 39.6 y 1.22
+teamsters seated fcol/ride_ft_rube@1.22 fcol/ride_ft_dutch@1.22 fcol/ride_ft_curly@1.22
+pend lodgepole
+opened false whit dist 33.9
+lodgepole: Double up with Rube's team | Take her down alone
+ok: Twice in one day. You must like the company. I am on my way somewhere,
+quick 1 holdups 0 docked 0
+phase camp:lodgepole leg0 label Camp on Lodgepole Creek, the Fort Laramie road camp visible true col visible false
+at camp 18:00 people fcamp/fire3 fcamp/cook fcamp/fire4
+hunt offered (no rifle) false
+turn in offered true pend  state {"phase":"camp","leg":0,"at":"lodgepole"} h 20 at road
+after sleep camp:lodgepole leg0 5.00
+pend guard
+guard: Stand the second guard, $1 | Let someone else take it
+ok: Back again? What else can I do for you? I am on my way somewhere, but 
+pay 100 bonus 0
+pend chug
+chug: Shift the sugar onto the mess wagon first | Ford with the sugar where it is
+ok: Still here, I see. What is it? I am on my way somewhere, but I can spa
+pend whiskey
+whiskey: Take a cup | Turn it down | Tell Whitcomb about the barrel
+ok: Twice in one day. You must like the company. I am on my way somewhere,
+docked 0
+phase fort:fort leg4 label Fort Laramie, Wyoming Territory fort visible true player -40.0 82.0
+sgt at flout sh0 hidden false
+sgt: Help unload at the storehouse, 50¢
+clerk: Hire a horse for the ride to Cheyenne, $7.00 | Whiskey at the trader's bar, 25¢ | Canned peaches, 75¢
+where Fort Laramie, Wyoming Territory
+where Fort Laramie, Wyoming Territory
+where Fort Laramie, Wyoming Territory
+save/load  on true phase fort:fort leg4
+pend cards
+cards: Sit in, $1 a game | Leave them to it
+ok: Back again? What else can I do for you? I am on my way somewhere, but 
+done: on false at cheyenne paid 1650 where Camp Carlin, the army depot whit sched 6
+ERRORS 0 
