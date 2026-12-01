@@ -76,4 +76,4 @@ Each test boots the game headless (SwiftShader WebGL), drives it through `window
 
 ## Tests on GitHub
 
-Every push to `main` that touches `source/` or `tests/` runs the 39 tests on GitHub Actions (`.github/workflows/tests.yml`): 12 parallel jobs, each building the game and running its share with `tests/run_ci.sh`; logs and screenshots are attached to the run. The same script runs a list by hand: `cd tests && bash run_ci.sh introtest "choicetest rest"`.
+Every push to `main` that touches `source/` or `tests/` runs the 37 tests on GitHub Actions (choicetest runs whole there, in six minutes) (`.github/workflows/tests.yml`): 10 parallel jobs, each building the game and running its share with `tests/run_ci.sh`; logs and screenshots are attached to the run. The same script runs a list by hand: `cd tests && bash run_ci.sh introtest "choicetest rest"`.

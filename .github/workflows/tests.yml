@@ -1,4 +1,4 @@
-# The regression suite of Main Street, Bluestem, Kansas 1870: 39 headless-Chrome tests in 12 parallel jobs.
+# The regression suite of Main Street, Bluestem, Kansas 1870: 37 headless-Chrome tests in 10 parallel jobs.
 # Each job builds the game from source/ (python3 build.py, then tests/build.sh writes tests/index.html), runs its share of
 # the tests under SwiftShader with tests/run_ci.sh, and uploads the logs and screenshots. Runs on every push and pull
 # request that touches the game, and by hand from the Actions tab.
@@ -27,9 +27,7 @@ jobs:
         include:
           - { name: perftest,   tests: 'perftest' }
           - { name: gfxtest,    tests: 'gfxtest' }
-          - { name: choice-rest, tests: '"choicetest rest"' }
-          - { name: choice-A1,  tests: '"choicetest A1"' }
-          - { name: choice-A2,  tests: '"choicetest A2"' }
+          - { name: choicetest, tests: 'choicetest' }
           - { name: map-intro,  tests: 'introtest rvtest maptest loosetest' }
           - { name: money-history, tests: 'moneytest histtest hstest landtest err' }
           - { name: abilene-fort, tests: 'xttest xttest2 xttest3 forttest gdtest' }
@@ -60,7 +58,7 @@ jobs:
           # the preload shim points Playwright at the runner's Chrome, as in the cloud workspace
           NODE_OPTIONS: --require ${{ github.workspace }}/tests/pwchrome.js
           CHROME_PATH: /usr/bin/google-chrome
-        run: cd tests && eval bash run_ci.sh ${{ matrix.tests }}
+        run: cd tests && bash run_ci.sh ${{ matrix.tests }}
 
       - name: Upload logs and screenshots
         if: always()
@@ -75,7 +73,7 @@ jobs:
           retention-days: 30
 
   summary:
-    name: all 39 tests
+    name: all 37 tests
     needs: suite
     if: always()
     runs-on: ubuntu-latest

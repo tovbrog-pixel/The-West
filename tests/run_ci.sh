@@ -7,7 +7,7 @@ for t in "$@"; do
   echo "== $n $a  $(date -u +%H:%M:%S)"
   timeout 3600 node $n.js $a > logs/${n}${a:+_$a}.log 2>&1; r=$?
   echo "$n $a exit $r" | tee -a logs/status_ci.log
-  tail -3 logs/${n}${a:+_$a}.log
+  tail -3 logs/${n}${a:+_$a}.log; [ $r -ne 0 ] && grep -nE '^FAIL|^not ok|rror' logs/${n}${a:+_$a}.log | head -30
   [ $r -ne 0 ] && fail=1
 done
 exit $fail
