@@ -73,3 +73,7 @@ bash run38.sh            # the whole suite; results in logs/status38.log (run39a
 ```
 
 Each test boots the game headless (SwiftShader WebGL), drives it through `window.__town.dbg` and prints a log. Exit code 0 means pass. In a cloud workspace a full run takes over an hour; individual tests take 2 to 10 minutes.
+
+## Tests on GitHub
+
+Every push to `main` that touches `source/` or `tests/` runs the 39 tests on GitHub Actions (`.github/workflows/tests.yml`): 12 parallel jobs, each building the game and running its share with `tests/run_ci.sh`; logs and screenshots are attached to the run. The same script runs a list by hand: `cd tests && bash run_ci.sh introtest "choicetest rest"`.
