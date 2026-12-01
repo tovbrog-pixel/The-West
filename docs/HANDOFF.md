@@ -2,7 +2,7 @@
 
 ## The game today
 
-Published version: PUBLISHED_VERSION of the artifact (https://claude.ai/artifact/MMiSjsf5DE7ZmL4KbaP7g1): the merged build of November 30 (1796135305-b69c, see Tests) plus the frame-rate file of December 1 (`src/33zu_perf.js`, now in this package's `src/`); the 11 region scripts are unchanged since 1796095918-d416. This package's `build/` folder holds exactly those 12 files (the core `index.html` and 11 region scripts, the newest region being `gfx`).
+Published version: 1796141560-359b of the artifact (https://claude.ai/artifact/MMiSjsf5DE7ZmL4KbaP7g1): the merged build of November 30 (1796135305-b69c, see Tests) plus the frame-rate file of December 1 (`src/33zu_perf.js`, now in this package's `src/`); the 11 region scripts are unchanged since 1796095918-d416. This package's `build/` folder holds exactly those 12 files (the core `index.html` and 11 region scripts, the newest region being `gfx`).
 
 The map, east to west: St. Louis, the Missouri River (11 landings and woodyards, a sidewheel packet with a full crew), Kansas City, Abilene, Bluestem (start), Fort Larkin, the homestead claim in the Smoky Hill breaks, Hays City and the Saline buffalo range with the Cheyenne hunting camp, the Kansas Pacific to Denver, Denver, Golden, Central City and the mines, the Denver Pacific to Cheyenne and Camp Carlin, and the freight road to Fort Laramie. Riding roads connect Cheyenne to Fort Laramie (88 miles), Cheyenne to Denver (110), Denver to Golden (15), Golden to Central City (20) and Bluestem to Abilene (57).
 
