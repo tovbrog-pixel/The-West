@@ -60,7 +60,7 @@ jobs:
           # the preload shim points Playwright at the runner's Chrome, as in the cloud workspace
           NODE_OPTIONS: --require ${{ github.workspace }}/tests/pwchrome.js
           CHROME_PATH: /usr/bin/google-chrome
-        run: cd tests && eval bash run_ci.sh ${{ matrix.tests }}
+        run: cd tests && bash run_ci.sh ${{ matrix.tests }}
 
       - name: Upload logs and screenshots
         if: always()
